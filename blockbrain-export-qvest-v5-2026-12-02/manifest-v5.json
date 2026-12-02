@@ -1,0 +1,1498 @@
+{
+  "paket": "blockbrain-export-qvest-v5-2026-12-02",
+  "export_datum": "2026-12-02",
+  "hinweis": "manifest-v5.json selbst ist nicht in der Liste enthalten (Selbstreferenz unmoeglich).",
+  "dateien": [
+    {
+      "quellpfad": "/home/user/knowledge/arbeitsstil-regeln/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_arbeitsstil-regeln.md",
+      "bytes": 3647,
+      "sha256": "9ee4bc75cd57c5207fd0987b527bb54f6250d9ac09a0933c51020771902d3890"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/chatname-register/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_chatname-register.md",
+      "bytes": 13913,
+      "sha256": "e2db89557b7ef675327392c93955fbcb3ed143cd5bf8fa69e9a9a522a9dc020a"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_corporate-design.md",
+      "bytes": 12726,
+      "sha256": "6015439ab4448d55cb3007f306f078b54ddd8808eadd8baec7d1153fc269d10b"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/dj-equipment/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_dj-equipment.md",
+      "bytes": 1498,
+      "sha256": "3648fbbadfeead2c0d2ba2b26f945f7b58acf013fb3875f47299ca086337eebe"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/intel-arc-openvino-ai/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_intel-arc-openvino-ai.md",
+      "bytes": 789,
+      "sha256": "fb059b2785b8af8dbdbc7338d68404711201f1d7ae28de7acf6f907c2aef671a"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/intel-arc-openvino-ai/ist-daten-extra.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_intel-arc-openvino-ai_ist-daten-extra.md",
+      "bytes": 25166,
+      "sha256": "92a10cf56dacfafd504173cd526a311672e4670fa4c5d09e53dc6418e3593410"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/intel-arc-openvino-ai/ist-daten.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_intel-arc-openvino-ai_ist-daten.md",
+      "bytes": 11140,
+      "sha256": "4670c07ffc18442018fbe6b0d78d9b8043517ad04497fe31be1b971e42c4e398"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/operational-rules/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_operational-rules.md",
+      "bytes": 2683,
+      "sha256": "55b694e5a7edac38b377c52729afd839cc3618a201cbb1e16a0bd0de02903a7e"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/privat-hardware/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_privat-hardware.md",
+      "bytes": 15238,
+      "sha256": "8ee371dc5fc312c6018b18b8f38e78a3190857e7b5acd975e6a150cd61869ece"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/prompt-vorlagen/KNOWLEDGE.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_prompt-vorlagen.md",
+      "bytes": 8374,
+      "sha256": "54a8ccf85ab912cadfd88a4f34419a1a1bd036cbe475d6298e69ff5036cd6c9e"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/prompt-vorlagen/blockbrain-leitfaden-volltext.md",
+      "zielordner": "01-regeln-und-prompts",
+      "zielname": "knowledge_prompt-vorlagen_blockbrain-leitfaden-volltext.md",
+      "bytes": 6744,
+      "sha256": "2e19797346ead52f13be31f46304b2709bbc96f76f08055bd8e8d87e29b2ab22"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/KNOWLEDGE.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank.md",
+      "bytes": 1389,
+      "sha256": "518953aa669b918e2b7efc8723409160a7bce2aa32a12fb194b88a644d3a20b2"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/chatverlaeufe.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_chatverlaeufe.md",
+      "bytes": 8972,
+      "sha256": "a4d6631cb46f875c612efd0001dd6067a09e867aa7be018552afcc1da9ace716"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/distributionen.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_distributionen.md",
+      "bytes": 7468,
+      "sha256": "4e5c6170c8180a61adb51222cba620ab370f61a8f9bd69bda92b1b2b087e72a0"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/el10-vm-betrieb.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_el10-vm-betrieb.md",
+      "bytes": 4602,
+      "sha256": "94259ad80ae70d1d3b44bb537800ef68902cdd2e053f3202d7fb3fe38abbc640"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/ki-inferenz-server.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_ki-inferenz-server.md",
+      "bytes": 4756,
+      "sha256": "a9df76fec3dc9a99e6946fbca94ba41b2d7a7ea71718ea854d8e1e25b8b72bc2"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/projekt-quellen.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_projekt-quellen.md",
+      "bytes": 4338,
+      "sha256": "8789faaa87fb20339915fadb3db6a60336162e78188e91cbe2dda84542fb959d"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/proxmox-host-linux.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_proxmox-host-linux.md",
+      "bytes": 3392,
+      "sha256": "f74b3a0eef7f034a3e1d5fb38ce24b103903e9cabacefcfe206a67f520b92cb8"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/script-engineering.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_script-engineering.md",
+      "bytes": 3017,
+      "sha256": "cf4f62ebdadc6173cfb3c2adec1b67cfc62f1b5e996debbb3a483daacfe39cc0"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/linux-datenbank/startprompts-redaktionsrunde.md",
+      "zielordner": "02-linux-datenbank",
+      "zielname": "knowledge_linux-datenbank_startprompts-redaktionsrunde.md",
+      "bytes": 4856,
+      "sha256": "164d3763f1ffc172b56ae0cfc8192d1a75298a2f1f30839ab7bbafb5b05dfe6d"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.AV.MEDIA-DRIVER.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.AV.MEDIA-DRIVER.md",
+      "bytes": 1091,
+      "sha256": "c44aca359b34931200f1cf0c131d06cd9f80e4635b1c519fec3e15dc267f1b88"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.AV.ONEVPL.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.AV.ONEVPL.md",
+      "bytes": 892,
+      "sha256": "0aa467a436b44c9923249f960bf75bf6b5caf62a0aef243102d21dec3705b9e6"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.AV.QUICKSYNC.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.AV.QUICKSYNC.md",
+      "bytes": 1458,
+      "sha256": "82a1dc13e8adff8cbcad90b8880b2c51a4945b2afe52d58772310bce665371e6"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.BOARD.MATX-1851-MARKT.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.BOARD.MATX-1851-MARKT.md",
+      "bytes": 4642,
+      "sha256": "c24f79538f021e7144030a0b89a76f75b41807869d851694a34dc442ea49ac05"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.CPU.CORE-ULTRA-270K-PLUS.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.CPU.CORE-ULTRA-270K-PLUS.md",
+      "bytes": 3742,
+      "sha256": "c6bee58fd67b2446b0df4509fbde98eb6418f158f5cb524abd71f76370950505"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.GPU.ARC-PRO-B60.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.GPU.ARC-PRO-B60.md",
+      "bytes": 4040,
+      "sha256": "543e1f710771fa821b7fb94c157ca949656dceec6e3a0aa08446ae19d8ab02d6"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.NETZ.ETHERNET-NICS.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.NETZ.ETHERNET-NICS.md",
+      "bytes": 4774,
+      "sha256": "565c2396a7da241b3c5f69c0684f2edc5dd61e503a71c6ef9136133eb3bd5e9c"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.PCH.SERIES-800.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.PCH.SERIES-800.md",
+      "bytes": 3863,
+      "sha256": "e4aa9df8f09ae17cc1b87e8e928630631bcd4ed9d430028fa6bba7f372288585"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.COMPUTE-RUNTIME.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.COMPUTE-RUNTIME.md",
+      "bytes": 2098,
+      "sha256": "a7c4216b24b5d6f427fa3180804475822905f805ab3aaeb797b25051390bd9bb"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.LLAMA-CPP.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.LLAMA-CPP.md",
+      "bytes": 3415,
+      "sha256": "bf743e63814bd32e7f7cdd2cdffa958938be2f6e83271a4be0d4039b4d97a52b"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.LLM-MODELLE-INT4.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.LLM-MODELLE-INT4.md",
+      "bytes": 2313,
+      "sha256": "587b69ae6cce5793c08b876fd32e9d351925acd130da45f634e635716985ecd9"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.OPENVINO-BASE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.OPENVINO-BASE.md",
+      "bytes": 2130,
+      "sha256": "0d9fc658751e735f80f4a0319ceb8d7b261b59acab8de56b1c896d2c6a9d8665"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.OPENVINO-GENAI.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.OPENVINO-GENAI.md",
+      "bytes": 2869,
+      "sha256": "614a7d3bfff498630c5d55e6381d4620a0fd188f56e4065edffada7d86c8dd71"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.OPENVINO-OEKOSYSTEM.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.OPENVINO-OEKOSYSTEM.md",
+      "bytes": 3696,
+      "sha256": "b50cdf98d2264f1709ede2cc989e024183c7bff5013cc44219cc3c19c42670d9"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.OPENVINO-OVMS.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.OPENVINO-OVMS.md",
+      "bytes": 6681,
+      "sha256": "d59b79e6b61b20a2d1e973e1e5052bead739bda1da0908da21d64a7532deedc3"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.OPENVINO-TOOLKIT.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.OPENVINO-TOOLKIT.md",
+      "bytes": 1663,
+      "sha256": "bbf7f584252950a7bb2729110898aeaa65b5d804e9185e971d9e29a87c4550c9"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.OPTIMUM-CLI.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.OPTIMUM-CLI.md",
+      "bytes": 2249,
+      "sha256": "655943d43a8a060469b3d953f8894592c0cbfa9445f947ae69c10504286a7298"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.SW.PODMAN-QUADLET.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.SW.PODMAN-QUADLET.md",
+      "bytes": 2135,
+      "sha256": "fca0075a965a55b3013eab33a4515d17e0c96fa858edbc5cf5996b1763b48b5f"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.VIRT.PROXMOX-VE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.VIRT.PROXMOX-VE.md",
+      "bytes": 3143,
+      "sha256": "bb0327d94ad844b911614da1b02693288b41774547cb3873545540c4a56d6560"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/INTEL.VIRT.SR-IOV.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_INTEL.VIRT.SR-IOV.md",
+      "bytes": 4250,
+      "sha256": "6610803a6785b36a6c05ae282edaafb54e544844a9aa5fc23e11a63e710d5fab"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/knoten/KNOWLEDGE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knoten_KNOWLEDGE.md",
+      "bytes": 7487,
+      "sha256": "31cbecc1dfbdba35eb54658953992fc5bf65ab8374f95f7e26e9aaef6642bddb"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-6-nvidia-knowledge-hub/KNOWLEDGE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-6-nvidia-knowledge-hub.md",
+      "bytes": 4035,
+      "sha256": "cc420143206778d3690fd127f09dc85f25278a5e600ba90961efd546250c24b5"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-6-nvidia-knowledge-hub/projektanweisung.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-6-nvidia-knowledge-hub_projektanweisung.md",
+      "bytes": 10324,
+      "sha256": "59312d36c65060fe152bf057af7a65e487c707cd7facd5905df5fd00b640b2d4"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-66-amd-knowledge-base/KNOWLEDGE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-66-amd-knowledge-base.md",
+      "bytes": 4401,
+      "sha256": "41862ca47f0c7934e9176729e845acd8a4e4979caf5f5aaaa9b2197e34e6db3a"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-66-amd-knowledge-base/projektanweisung.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-66-amd-knowledge-base_projektanweisung.md",
+      "bytes": 11294,
+      "sha256": "e1e3aa09a63aeb267961a7cc1b266338c3ec877a6a5c2042fd26f793fa3522c6"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-amd-nvidia-knowledge-cache/KNOWLEDGE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-amd-nvidia-knowledge-cache.md",
+      "bytes": 3578,
+      "sha256": "5041ab95327a02ad6595be72ec4c0d33b900f9ca251784df29ec8809f351659c"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-amd-nvidia-knowledge-cache/projektanweisung.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-amd-nvidia-knowledge-cache_projektanweisung.md",
+      "bytes": 1310,
+      "sha256": "add3ca36cbee48fc1ed33d53a00f0d6067355d7b4d59c5c11d5d753d601cbc74"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/KNOWLEDGE.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-intel-knowledge-cache.md",
+      "bytes": 5583,
+      "sha256": "8dc4bab83a23a89ae7837e9235bf51bfc03062134e7552caedc5b0b53c56b2a4"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/66-6-intel-knowledge-cache/projektanweisung.md",
+      "zielordner": "03-hardware-caches",
+      "zielname": "knowledge_66-6-intel-knowledge-cache_projektanweisung.md",
+      "bytes": 8925,
+      "sha256": "25b7f1957af59c367dda5e42eaf7add4d675cd03df84b0f6dde48ffc45a106a0"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/barco-ctrl-api/KNOWLEDGE.md",
+      "zielordner": "04-barco-ctrl",
+      "zielname": "knowledge_barco-ctrl-api.md",
+      "bytes": 1357,
+      "sha256": "e4ce052d25992ba575f2766a04ac733d508f22bba50fa804c39bfd3aa6baf771"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/barco-ctrl-api/api-referenz.md",
+      "zielordner": "04-barco-ctrl",
+      "zielname": "knowledge_barco-ctrl-api_api-referenz.md",
+      "bytes": 9259,
+      "sha256": "831a0a6f34d3eb7add4ca11e39580b73b24bd17ffbcb4175743f222493ef5be7"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/barco-ctrl-api/bericht-und-scripte.md",
+      "zielordner": "04-barco-ctrl",
+      "zielname": "knowledge_barco-ctrl-api_bericht-und-scripte.md",
+      "bytes": 2508,
+      "sha256": "e038b900f417b1e8119fd345a0289d0343f9ac2b0fe95ebdf04bf2b542680232"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-ki-doku/KNOWLEDGE.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-ki-doku.md",
+      "bytes": 45926,
+      "sha256": "9679c64cae3fcaa158232a9be61aa5451b78349615951f2f9a7fe6abccc45f4c"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-ki-doku/gewichtung-begruendung.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-ki-doku_gewichtung-begruendung.md",
+      "bytes": 10299,
+      "sha256": "86a5c774429afca3716ae6c9e13f44c1167e9e951971d19bd07a69dc12535509"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-ki-doku/nutzwertmatrix-gpu-anbindung.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-ki-doku_nutzwertmatrix-gpu-anbindung.md",
+      "bytes": 25978,
+      "sha256": "dd6a9f070cd8fba5aedd4a6791d642dfc8162459a5f71f56ce70a497805c7eb0"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-ki-doku/startprompt-antrag-neuaufbau.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-ki-doku_startprompt-antrag-neuaufbau.md",
+      "bytes": 8793,
+      "sha256": "6aa74fd1437642fe12fb64a9d6074d33f8c36ab8921a20ce0a05497f885876bf"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-ki-doku/startprompt-matrix-fortsetzung.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-ki-doku_startprompt-matrix-fortsetzung.md",
+      "bytes": 9278,
+      "sha256": "42f88b550ee11c4fcc0823f350bbe59517e10026c940a1c0302ef25e99ba1be8"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-rack-projekt/KNOWLEDGE.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-rack-projekt.md",
+      "bytes": 786,
+      "sha256": "7a5bb7689c3aed9a2ad033e94d84016d8ae80fb73439d711604ebedb165cb6b1"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-rack-projekt/firmen-netz.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-rack-projekt_firmen-netz.md",
+      "bytes": 3432,
+      "sha256": "7c692a6964db341abd7547bb12b2567ee63ef3519a76d20139c5818685a60d56"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-rack-projekt/project-status.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-rack-projekt_project-status.md",
+      "bytes": 55658,
+      "sha256": "71581b8cd7a96d13b1043320a9f45195f2e047aeaff06d041a329888cd651cf6"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/ihk-rack-projekt/rahmenkontext.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_ihk-rack-projekt_rahmenkontext.md",
+      "bytes": 2180,
+      "sha256": "9c89e858552e33951cb198bcfbf3f44e59c353e9c1173abbb69aa2addb628ef1"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/xdotzero/KNOWLEDGE.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_xdotzero.md",
+      "bytes": 87491,
+      "sha256": "0104826c80a0b62235025736c31eebe7058c03a0bea7ebb7b575d3aaddb525e5"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/xdotzero/recherche-quellen.md",
+      "zielordner": "05-ihk-projekt",
+      "zielname": "knowledge_xdotzero_recherche-quellen.md",
+      "bytes": 3607,
+      "sha256": "1a9cec70b6f002545f2c86803f240709adecd64728e09b5ab8de1cccfbada0b7"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/3f8c5714-b25a-43c6-bfd7-bf89aa844345",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591954_27_technical_textextrakt.md",
+      "bytes": 76988,
+      "sha256": "20086c43331c1bbc26accc44a6bc80376a9f5a34648c88398e05e61d7c124762"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/ca8e9443-da11-46b0-8748-15fabc74f3a2",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591958_08_note.xlsx",
+      "bytes": 22149,
+      "sha256": "2a5586413414b76849e2efa9ceeb91b56ddf448682748ca2aa7e896af1193bde"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/eeb22fae-f429-49e9-bb0c-635116b8ab98",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591959_04_note_textextrakt.md",
+      "bytes": 15433,
+      "sha256": "cad3e6f82b04034bb85a940dbaede02f3f5eaff0eca578c529db791b81247e1c"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/25f3f2ed-6447-4928-bc6a-6841d1a31dd8",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591966_15_technical_textextrakt.md",
+      "bytes": 27773,
+      "sha256": "3929ada2d365266a5872f3f4e4bc204e7464244fae09282b8c856e7d4a4f8ceb"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/7856304d-0e2f-4af9-b901-1bc3d5bbb2e5",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591968_15_userguide_textextrakt.md",
+      "bytes": 65522,
+      "sha256": "ea62fe54ec0477f6a66a89b6253840bf9168ff4fe6afc555ed6f7992dcc8faf2"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/a6cd8f3c-d0ad-452d-a8f3-58557e58fc25",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591969_22_installation_textextrakt.md",
+      "bytes": 315414,
+      "sha256": "9ffb6b68d137f2c325ffea2826dd88c9f104467772c7347748fb61cf5a5f2b1f"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/97c54786-8972-463a-8487-2bffeb745745",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591983_26_releasenote_textextrakt.md",
+      "bytes": 13215,
+      "sha256": "e251e878042515761f7dcd6cb3fcf56439c74b26ef691116101f7b5960194c6a"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/9c5dea47-9733-4a53-8135-666e0f0e4b07",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591984_02_qsg.html",
+      "bytes": 90725,
+      "sha256": "2222085ae5e11c6bbf13392cca127ad96e54f57ea5247cc8b901b918448aaf89"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/05f80800-20b8-4df8-a15c-28a9aa4d54a3",
+      "zielordner": "06-bibliotheken",
+      "zielname": "bibliothek_barco-ctrl-api_r591987_06_installation.html",
+      "bytes": 1335649,
+      "sha256": "c100b4878afb9451a726f03120ace54939ed23f1f6344c77f964b84d061f0f16"
+    },
+    {
+      "quellpfad": "/home/user/skills/docts/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_docts.md",
+      "bytes": 4134,
+      "sha256": "933a4be6798a85aa87e8a97bd3c03a687092478a7294b38972224983855395e5"
+    },
+    {
+      "quellpfad": "/home/user/skills/gov-m-l/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_gov-m-l.md",
+      "bytes": 4966,
+      "sha256": "2dedd7c8627d55f201524213438066b230a2bd38516e51b578e4cfb246a45d60"
+    },
+    {
+      "quellpfad": "/home/user/skills/it-av-vergleich/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_it-av-vergleich.md",
+      "bytes": 2670,
+      "sha256": "560a69f848bb14e877cb8519bba184679fc039eac17a4fd37397e0c85d180de5"
+    },
+    {
+      "quellpfad": "/home/user/skills/it-av-vergleich/vorlage.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_it-av-vergleich_vorlage.md",
+      "bytes": 1959,
+      "sha256": "d6e24d096e6c036c3bc45d890fae6d6aa37fceffcc3190510991a43bc003e0cb"
+    },
+    {
+      "quellpfad": "/home/user/skills/projektspecs/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_projektspecs.md",
+      "bytes": 6868,
+      "sha256": "c50919511f9fdc2f5ca3a1c3c0a0c6aa7df6deb6119997e9aca3e0b1ae79f63a"
+    },
+    {
+      "quellpfad": "/home/user/skills/qrange/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_qrange.md",
+      "bytes": 10739,
+      "sha256": "bbbfcb998d8bdcc4672dd53486f604b4244b3b18b120ccade6be091699a4dcfe"
+    },
+    {
+      "quellpfad": "/home/user/skills/qvest-docs/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_qvest-docs.md",
+      "bytes": 5290,
+      "sha256": "b606397a84a2cb0ec0b285428b634465817f1f5665a43b796473a57dddf57ec1"
+    },
+    {
+      "quellpfad": "/home/user/skills/qvest-tone/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_qvest-tone.md",
+      "bytes": 3373,
+      "sha256": "aa26e31b2935feb9237b1226f14379f3708ece9a9574a57a571037cea239f0cb"
+    },
+    {
+      "quellpfad": "/home/user/skills/rechtsdatenbanken/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_rechtsdatenbanken.md",
+      "bytes": 4048,
+      "sha256": "7cdde4072efa8b10037357da9ada6477c452b326de3802fb6dc7f24edea96a80"
+    },
+    {
+      "quellpfad": "/home/user/skills/redaktionsrunde/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_redaktionsrunde.md",
+      "bytes": 3716,
+      "sha256": "475cf1446a00d9fd01de9efcaa2963aadd8260782b7681923678de6f4a166de8"
+    },
+    {
+      "quellpfad": "/home/user/skills/redaktionsrunde/rollen.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_redaktionsrunde_rollen.md",
+      "bytes": 6460,
+      "sha256": "019157fef42bb950698c0392881643b9b0ef584c91919811de9b65dfa96b3c77"
+    },
+    {
+      "quellpfad": "/home/user/skills/repos-r-d/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_repos-r-d.md",
+      "bytes": 5349,
+      "sha256": "fe985353023122f58f231d555dcda9e90fd30c1f69b2447456dff4062d741dc8"
+    },
+    {
+      "quellpfad": "/home/user/skills/workbook/SKILL.md",
+      "zielordner": "90-skills-djanco-api",
+      "zielname": "skill_workbook.md",
+      "bytes": 5821,
+      "sha256": "0dd68dec852ed41a5d73e3cf9d8887de6cd8d632cd7e242813b1e137bafcca72"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'docts' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_docts.md",
+      "bytes": 4175,
+      "sha256": "ef1d404505c9af883a37a82202865ba0f735b0e2dd402e22049fdd4fe7ce6966"
+    },
+    {
+      "quellpfad": "/home/user/INSTRUCTIONS.md",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_global-anweisung.md",
+      "bytes": 4834,
+      "sha256": "7cdeaf014a93e4a8dace9ec0488749183a325e06c2778c8fcdfa623fd6addc4d"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'gov-m-l' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_gov-m-l.md",
+      "bytes": 5005,
+      "sha256": "b293e9c17a8b205c12742bc968e62a22925ba4dc089392fbc737621a4624d434"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'it-av-vergleich' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_it-av-vergleich.md",
+      "bytes": 2746,
+      "sha256": "2cc2fa1d16934440b783481a378aa6994d3e3765dc0a637850b2bb122e68b6a4"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'project-chats' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_project-chats.md",
+      "bytes": 3051,
+      "sha256": "aff9e15caf3cf557df901d769df291a714b760b60529fe7b526442a89cdd6412"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'projektspecs' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_projektspecs.md",
+      "bytes": 6925,
+      "sha256": "ddbb3cb15a1abddac76d07f20190da476b453e557d0a720e7bacf349e5004e03"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'qrange' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_qrange.md",
+      "bytes": 10801,
+      "sha256": "d901b565e9b23eac9a6fc7031d7a88804ab4d866d3bb92b9b465f741fb638d10"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'qvest-docs' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_qvest-docs.md",
+      "bytes": 5335,
+      "sha256": "c2901673dab43e3117758acf124ef1f1e0a12836ee1cc4851779358207c2422e"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'qvest-tone' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_qvest-tone.md",
+      "bytes": 3416,
+      "sha256": "47e73389e5c64740e7ea245415cf296db62253c14f2732eb37684afd79a71584"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'rechtsdatenbanken' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_rechtsdatenbanken.md",
+      "bytes": 4095,
+      "sha256": "eb63cf8de4a51f909d41fca8f84f1bcb37cf21c8bff4a2ddb95eaec0c9bc5401"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'redaktionsrunde' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_redaktionsrunde.md",
+      "bytes": 4926,
+      "sha256": "5ce584f69d2a4be64e08519b134922c24ddc4cbb3969330c0277f45675633515"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'repos-r-d' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_repos-r-d.md",
+      "bytes": 5396,
+      "sha256": "7b56e597f5c01f1bf38560f9476057de3104ec2e8959cc5d1767ca40f82726d2"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'windows-ki-desktop' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_windows-ki-desktop.md",
+      "bytes": 3609,
+      "sha256": "e23a9d92c455ed1f53a283ae0fb3d9c65e1d0f4299c39be1f4e551d2c80988bf"
+    },
+    {
+      "quellpfad": "vibe-api-registry: skill 'workbook' (latest version)",
+      "zielordner": "91-skills-vibe-api",
+      "zielname": "skill_vibe-api_workbook.md",
+      "bytes": 5856,
+      "sha256": "246267fc5671fb2845c865db71b49e27134bf325887d5395b0d74af2a7ac81a2"
+    },
+    {
+      "quellpfad": "/home/user/skills/artifacts/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_artifacts.md",
+      "bytes": 3027,
+      "sha256": "2424f39bb4040f55be49563e28a3c2e63b380840b7a882c5a1a7d132651974d6"
+    },
+    {
+      "quellpfad": "/home/user/skills/build-knowledge-from-connectors/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_build-knowledge-from-connectors.md",
+      "bytes": 51535,
+      "sha256": "cbcd6d3c329e7af12586cd3273a821bef6d8fe57b679bd77d9ebbedd5ef01896"
+    },
+    {
+      "quellpfad": "/home/user/skills/build-my-knowledge/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_build-my-knowledge.md",
+      "bytes": 51547,
+      "sha256": "4e3a0af67d1f6c0367fd5ad158fb610ce069f0779138ac695c9961d1c9691362"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react.md",
+      "bytes": 5176,
+      "sha256": "9cef764c4fc072c3694badf5534ca80028b2839aa4a95d3aeb35cead7a5be25f"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/component.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react_references_component.md",
+      "bytes": 2326,
+      "sha256": "6aa1a1aebc498a9ddb686e36b6beb2131e79801bfaec0e2d5fe58d5a7f663581"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/dashboard.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react_references_dashboard.md",
+      "bytes": 5479,
+      "sha256": "bff381879c5abd30646480531b5713328a0949ca404bfd0f364ff6f03b1827d9"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/form-workflow.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react_references_form-workflow.md",
+      "bytes": 4473,
+      "sha256": "fa2e4a3441dd5de57fd2f31fc966d2e60aa7f402e4080d252d9f4a3854f1afe2"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/game.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react_references_game.md",
+      "bytes": 3820,
+      "sha256": "7db32ce9ddbaed72c1d197817ec012823372e7029b62b379bff1ddc0ac8c110a"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/small-app.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react_references_small-app.md",
+      "bytes": 3775,
+      "sha256": "19c9bb4d82976c9c6d0c8bf4fee91f24c995f6852d9d66ca9e91976bea255c10"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/ui-heavy-prototype.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas-react_references_ui-heavy-prototype.md",
+      "bytes": 6982,
+      "sha256": "f7a677f2efb6424596b9a2d69101548044a5695332c1d695f709888e250796d1"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas.md",
+      "bytes": 11898,
+      "sha256": "de25b16274fb9278cdec50583adb6d90b4455e75c4c336b8c605f301453f2f7d"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/references/code.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas_references_code.md",
+      "bytes": 544,
+      "sha256": "be298c863de9d1f607fced410dd94d4191491ff241be8345630378ff1cfd93ec"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/references/diagrams.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas_references_diagrams.md",
+      "bytes": 7963,
+      "sha256": "815ce4462453072181aa9240ef5825e6fb38ba6ecc92bc52658e8b95d5dc2563"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/references/documents.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas_references_documents.md",
+      "bytes": 1111,
+      "sha256": "1fe1984510fbf3f075db036135cd1a5537299ae0e92edd313fe449ba09f42cec"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/references/html.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas_references_html.md",
+      "bytes": 1968,
+      "sha256": "792109c36938d7ab476a44489b4741552a04819f2f79eed6f602ab061efeefee"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/references/slides.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas_references_slides.md",
+      "bytes": 1488,
+      "sha256": "744697baedb4e21e934521575fd6fcd8ff611b2726f957d18732eeb68800b2de"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas/references/table.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_canvas_references_table.md",
+      "bytes": 2065,
+      "sha256": "e48dd7eec564c40027f17fbd6cc1ebd560d1184d18ba92a83d52d0e70a2479ee"
+    },
+    {
+      "quellpfad": "/home/user/skills/challenge-my-thinking/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_challenge-my-thinking.md",
+      "bytes": 2130,
+      "sha256": "af05e1157b63ebb2ddc2736e02cdfd549864679baf552ab71fe2eac843329ef8"
+    },
+    {
+      "quellpfad": "/home/user/skills/create-skill-from-knowledge/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_create-skill-from-knowledge.md",
+      "bytes": 4026,
+      "sha256": "3f3ebd3be48091d0e41b7b13d24773e0806d46000157f1a22724ad3fff880595"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis.md",
+      "bytes": 5789,
+      "sha256": "cd4488f2041a200d2b861591ae840911c989a4af18c7352d2fe01d658b756307"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/inputs.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis_inputs.md",
+      "bytes": 2993,
+      "sha256": "bd68e714eaeab51b9e3dbcf40c7aacc23c286d1f14fa9d66ce9a864eaa28bebf"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/methods/simulation-and-optimization.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis_methods_simulation-and-optimization.md",
+      "bytes": 926,
+      "sha256": "e9a4d04f710acb69690c0ffa59026b11d5ba601120a90d96cf517308f5afb295"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/methods/statistics-and-modeling.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis_methods_statistics-and-modeling.md",
+      "bytes": 1237,
+      "sha256": "d311c0c610fa7f3477a3c8856df7f44d93c25d290afc5617defb178642261192"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/methods/verification.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis_methods_verification.md",
+      "bytes": 925,
+      "sha256": "f92baf8617b04915bb30cbf8159c7d95b78612d0609e17f217ee0b1c0d8f1525"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/python/library/bundles/requirements.in",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis_python_library_bundles_requirements.in",
+      "bytes": 179,
+      "sha256": "e101c437236235190427368ff4b71ef7897664de724f6376a65bfb305ecb81b6"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/python/QUICK_START.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_data-analysis_python_quick_start.md",
+      "bytes": 3688,
+      "sha256": "45b0783376b5942620bd9c4214d639a7f1e56fe4e65c48c6020496243e42fdbb"
+    },
+    {
+      "quellpfad": "/home/user/skills/deep-research/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_deep-research.md",
+      "bytes": 5137,
+      "sha256": "bec6a2ec2c94020bc9c990d5a4a1883c9c172dd82a2be4e408979b2c485bec65"
+    },
+    {
+      "quellpfad": "/home/user/skills/discover-knowledge/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_discover-knowledge.md",
+      "bytes": 8847,
+      "sha256": "76a35de70d8616c04f61989d6a82a856bf31f544c878169a0d14505132039963"
+    },
+    {
+      "quellpfad": "/home/user/skills/doc-coauthoring/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_doc-coauthoring.md",
+      "bytes": 2547,
+      "sha256": "2fcaac122ee6e56bce168eb3c4fb21d8dd7b08605c76d55e73b17171e42d0bbb"
+    },
+    {
+      "quellpfad": "/home/user/skills/document-review/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_document-review.md",
+      "bytes": 2256,
+      "sha256": "cd0c8786359aac9aaa57a6b09639b688af2e836542b9cb309035c7e53b7f5ebe"
+    },
+    {
+      "quellpfad": "/home/user/skills/internal-comms/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_internal-comms.md",
+      "bytes": 2472,
+      "sha256": "7c68bf37fdc903b518d98b2244da65348385e04d852e15d9b1f76d82cba9b0b4"
+    },
+    {
+      "quellpfad": "/home/user/skills/interview-my-knowledge/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_interview-my-knowledge.md",
+      "bytes": 22779,
+      "sha256": "d78b304fb3c550052cfb17206a087064f7643656cfb2efe40af7c1ef71bc9407"
+    },
+    {
+      "quellpfad": "/home/user/skills/knowledge-mutations/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_knowledge-mutations.md",
+      "bytes": 15382,
+      "sha256": "4c08257845ca07b109bcb3209b784cabb9dd63d89d79bcdf9062f6de8abe4764"
+    },
+    {
+      "quellpfad": "/home/user/skills/knowledge-onboarding/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_knowledge-onboarding.md",
+      "bytes": 8242,
+      "sha256": "9157a5ce01ddc4e5575cfc3848f2eb32b93995ffde031fe46ab630fcb880bc80"
+    },
+    {
+      "quellpfad": "/home/user/skills/meeting-prep/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_meeting-prep.md",
+      "bytes": 3840,
+      "sha256": "9210fd5318c343351c7abba72076baa8b6a1826ee0433a1f3729538f4b7ffb9b"
+    },
+    {
+      "quellpfad": "/home/user/skills/mistral-self-knowledge/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_mistral-self-knowledge.md",
+      "bytes": 29533,
+      "sha256": "bbb486a2fcbc0828088b91f487d465e01854f7c0b1ba435432a205d48650b139"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder.md",
+      "bytes": 17958,
+      "sha256": "3217578ca93d036a2510474ed69dd247df8a07739ba7ce998eb075c5d1b4666b"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/layout-geometry.mjs",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_layout-geometry.mjs",
+      "bytes": 3475,
+      "sha256": "2f6ab25eb4931b9de5ac5de2fc8d58505498eb91392ce09ae59f9fe6bb20beca"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/layout-warnings.mjs",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_layout-warnings.mjs",
+      "bytes": 39908,
+      "sha256": "def76fb340a981126ce0a39d0180d31e6eeff5f2acae35c22cde0755413a4e12"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/design/compositions.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_design_compositions.md",
+      "bytes": 9911,
+      "sha256": "a72407c3260256690636a309568b062681fc7b42ef0b1db01015bb72974354d7"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/design/design-system-contract.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_design_design-system-contract.md",
+      "bytes": 1898,
+      "sha256": "87795fbffa6eef422659b386010ae0ef34ddb17d196caa5d481cf1f25bfb30cd"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/design/principles.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_design_principles.md",
+      "bytes": 2431,
+      "sha256": "f2949e62d4d3626716836d0b3afb0c36292697547e7dd097c0b23b7f52a7c82c"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/design/systems/analytical.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_design_systems_analytical.md",
+      "bytes": 1862,
+      "sha256": "7c16be7a78e01d0c187118c5ca2eae4cd62b579d34ddcbf33f3b2218bd8b2b7c"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/design/systems/editorial.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_design_systems_editorial.md",
+      "bytes": 1954,
+      "sha256": "cf5b73a046e5ba6d7a781993ebd47d977a254294ee97a465901b480e8f5f4756"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/design/systems/image-led.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_design_systems_image-led.md",
+      "bytes": 2088,
+      "sha256": "2725fcf3d9649f958af5cc47e8364b32cae926e6bfc23e02b24fb07f0f796086"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/examples/create-example.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_examples_create-example.md",
+      "bytes": 3819,
+      "sha256": "00afa37a002d59179fc2a473f1b84568f0bd319a0e1eee105cf5211777f24a62"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/examples/edit-example.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_examples_edit-example.md",
+      "bytes": 2226,
+      "sha256": "10ebec42f84080536413713febe2f82a20742a758dfcad922c5adbaef6f0ba94"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/examples/style-transfer-example.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_examples_style-transfer-example.md",
+      "bytes": 3321,
+      "sha256": "b61872d720c9c157ccc1263eef2102a1b83aa8100d64350b7e8ab92cbe0049b2"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/examples/template-following-example.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_examples_template-following-example.md",
+      "bytes": 3757,
+      "sha256": "5ef91ad33f77b6f26ab4e9c0a4f2e4f8ddfe4c803d8d9bec792ffcc7e8f294ed"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/planning/asset-selection.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_planning_asset-selection.md",
+      "bytes": 2073,
+      "sha256": "fc5bd7a1e3098b22dbc75c84fee14385830ea65e65da670b2eef4be632fd9794"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/planning/narrative-and-reader-tasks.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_planning_narrative-and-reader-tasks.md",
+      "bytes": 2342,
+      "sha256": "212920fffa66d2f31d3792e66ff17285b1ab1437b21f92f2a13b113a409626bb"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/planning/slide-archetypes.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_planning_slide-archetypes.md",
+      "bytes": 1790,
+      "sha256": "58cd5a9186cc868b4fd03c2a940d3fb8956edb1bc493eb3c6ba4af551037aa7d"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/python-pptx.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_python-pptx.md",
+      "bytes": 45079,
+      "sha256": "066bc4f0d920869247dab96062208c35ac2877ba9f70914b8df2c7b0dda4d09c"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/quality/preview-inspection.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_quality_preview-inspection.md",
+      "bytes": 3908,
+      "sha256": "a50acfd7df25be98de5f51d682f5c1da4a6c01b3ab6989d47a5799f0f1035c81"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/quality/save-and-delivery.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_quality_save-and-delivery.md",
+      "bytes": 3824,
+      "sha256": "5eeb369c072e804c2f16f8d46e6c63304f8aee534a65a4b1e5fc694618b7da89"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/quality/visual-review.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_quality_visual-review.md",
+      "bytes": 7062,
+      "sha256": "56feae4ea10632bc2b5b8e0ddd57520f4b68291987fded86d096ba0379490c26"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/workflows/create.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_workflows_create.md",
+      "bytes": 8883,
+      "sha256": "cfea07e3effac96e9c9100201d878c57abc5f6826c64a08a1099efcbc3d7cc7d"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/workflows/edit.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_workflows_edit.md",
+      "bytes": 7264,
+      "sha256": "fa2c95644b4c1a03a23b67d4d660d33103ba095fdbd648feeaaf62b2e28f25b7"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/workflows/style-transfer.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_workflows_style-transfer.md",
+      "bytes": 1122,
+      "sha256": "55184edfb0b105fa0846987f1a89a761c7118b65f746c1a57ce71f921a86bedf"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/references/workflows/template-following.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_references_workflows_template-following.md",
+      "bytes": 6898,
+      "sha256": "568bc8c2047ffc3f651ba398409ed394849fef6c782424940b080f48ce3e0e1c"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/render-pptx.mjs",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_presentation-builder_render-pptx.mjs",
+      "bytes": 6482,
+      "sha256": "d317b241c336957129d563ad24c870743ce0c8a3585a5d4654a87c48757b031c"
+    },
+    {
+      "quellpfad": "/home/user/skills/project-chats/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_project-chats.md",
+      "bytes": 3008,
+      "sha256": "b03befde9b7e12ba284fd7a888f91f68ea777f5539b55948551c04eb8e945a4a"
+    },
+    {
+      "quellpfad": "/home/user/skills/research-synthesis/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_research-synthesis.md",
+      "bytes": 2416,
+      "sha256": "494355bf47e61d2e73191acb76521c51c18dc6167fbcae74e0ef6e680de5ffd5"
+    },
+    {
+      "quellpfad": "/home/user/skills/rich-ui/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_rich-ui.md",
+      "bytes": 3903,
+      "sha256": "93ac890ccdb0ee64d4c4cbe4b5073cedd59b8b597be3e97eb952149d1d84c675"
+    },
+    {
+      "quellpfad": "/home/user/skills/rich-ui/checklist.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_rich-ui_checklist.md",
+      "bytes": 2625,
+      "sha256": "76a1aa2ac83308f04c64156f8b21de31c7f9271b29e6ee1df84c5eb990d8187f"
+    },
+    {
+      "quellpfad": "/home/user/skills/rich-ui/data-visualization.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_rich-ui_data-visualization.md",
+      "bytes": 14764,
+      "sha256": "487f7b48d8f437af76a4354a4c8982ce625ffb53e44668962229938adcc07b1d"
+    },
+    {
+      "quellpfad": "/home/user/skills/rich-ui/stock.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_rich-ui_stock.md",
+      "bytes": 17678,
+      "sha256": "a195ef2ed6a08bdda2cc23f8391ae8966dfdad7b62c0d7813c6ea7f9d908f725"
+    },
+    {
+      "quellpfad": "/home/user/skills/rich-ui/weather.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_rich-ui_weather.md",
+      "bytes": 6983,
+      "sha256": "b5cf6017882e2299084b269d48de1b3fa8403379e15bc136d3c5950c844d1e25"
+    },
+    {
+      "quellpfad": "/home/user/skills/sanitize-knowledge/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_sanitize-knowledge.md",
+      "bytes": 10005,
+      "sha256": "dca8952b5934df80f277a1dd989bbe09827fcadf2d8d939b6280454fa69ff4df"
+    },
+    {
+      "quellpfad": "/home/user/skills/skill-creator/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_skill-creator.md",
+      "bytes": 1877,
+      "sha256": "ac9f76b829ddc02ea195180c3bd460c07f56a8896642268633255a953584314c"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_spreadsheet-builder.md",
+      "bytes": 5830,
+      "sha256": "18e2e0df079552b6c2fa5e84abfa999ccbacbf69b67ee8c44caf4834434c54c0"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/runtime/library/bundles/requirements.in",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_spreadsheet-builder_runtime_library_bundles_requirements.in",
+      "bytes": 121,
+      "sha256": "d4676dc43471228d1103202915a3c6a3133c5673c922a853883764dde2f77076"
+    },
+    {
+      "quellpfad": "/home/user/skills/stakeholder-translator/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_stakeholder-translator.md",
+      "bytes": 2972,
+      "sha256": "c93554213087c996d4a96504f071a0994785cfe3f61a15c10b848d847e1d209e"
+    },
+    {
+      "quellpfad": "/home/user/skills/structured-extraction/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_structured-extraction.md",
+      "bytes": 2363,
+      "sha256": "7a6a0365cdc74b6512c650c4df438aa462ee79ad030b13854c6b923ab4babb8d"
+    },
+    {
+      "quellpfad": "/home/user/skills/userLibrary/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_userlibrary.md",
+      "bytes": 3049,
+      "sha256": "4c366c569e751b03f6018d268ecfe4d573f172cbe774520b3d921aee15434f01"
+    },
+    {
+      "quellpfad": "/home/user/skills/vibe-work-onboarding/SKILL.md",
+      "zielordner": "92-skills-plattform",
+      "zielname": "plattform_vibe-work-onboarding.md",
+      "bytes": 11160,
+      "sha256": "ecc2b9f318ff0943ab4f318130d53e42cf94a5267c9fb341f5b14a414540a4bb"
+    },
+    {
+      "quellpfad": "doclib://01a1a163-2d6b-72d0-8ba0-112b0ed2d53c/394eecb9-fff3-4d3f-8667-fea16d9211d0",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "bibliothek_barco-ctrl-api_barco_ctrl_maintain_api.json",
+      "bytes": 122678,
+      "sha256": "e4739bb6987c9bafdfcb8a0ca5c54e12e316f9b64ecd552bec4eabfc26c7fe78"
+    },
+    {
+      "quellpfad": "doclib://01a18cce-8f2a-716f-945e-e880ab0ca133/7935d08d-c374-4a43-b2e1-1081306a0a64",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "bibliothek_workbook-qde-5cg13450l1_qde-5cg13450l1.xml",
+      "bytes": 263425,
+      "sha256": "fd3dba44e6efca66c34ac3149ecb89c6dbd66f5efa1b238d66616f2dfae14df1"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/huggingface_logo-noborder.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_huggingface_logo-noborder.svg",
+      "bytes": 4590,
+      "sha256": "0d4304e57c0c90d1bec2fd12e33da2101654928395b12b7d5f64e832b95e45d5"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/malerkasse-logo.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_malerkasse-logo.svg",
+      "bytes": 5669,
+      "sha256": "0a026bdb1ec9f7749cc7418aa9e132cb61229d0b5c7d86f711b8134a677cf878"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/qvest-logo.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest-logo.svg",
+      "bytes": 1761,
+      "sha256": "945c9e1874d0f7d627e3a789e81f40aeb5822e365c17c4cbcc111896058491ab"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Qvest_Logo_black_RGB.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest_logo_black_rgb.svg",
+      "bytes": 1740,
+      "sha256": "5d93599ec57fa93e24ac42765af907a27d728e364303043c58a607cc84bc97ad"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Qvest_Logo_negative_RGB.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest_logo_negative_rgb.svg",
+      "bytes": 1737,
+      "sha256": "4fe7524d59d0c12b9a62d08a2e0eee5c49c8665877365b225af02e866ca3d287"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Qvest_Logo_positive_RGB.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest_logo_positive_rgb.svg",
+      "bytes": 1740,
+      "sha256": "17cc85ece0a66a6d1e2b50417fc54862b5c7863b6895157b1e64ff3b129e7c1e"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Qvest_Q_black_RGB.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest_q_black_rgb.svg",
+      "bytes": 708,
+      "sha256": "01e1cf3d7e869815a29299bb3439d93e8010fa8346438fdcb841b3dece9a0d80"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Qvest_Q_negative_RGB.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest_q_negative_rgb.svg",
+      "bytes": 705,
+      "sha256": "75370f35f209348f746fac369ec784450d243d587350af342b2bc2a144014330"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Qvest_Q_positive_RGB.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_qvest_q_positive_rgb.svg",
+      "bytes": 708,
+      "sha256": "c6124b693e714fcb6df3a420beebece413b2e93b894048cf63e2cf4ed503aef5"
+    },
+    {
+      "quellpfad": "/home/user/knowledge/corporate-design/Weltkarte_Tender_2026_03.svg",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "knowledge_corporate-design_weltkarte_tender_2026_03.svg",
+      "bytes": 75211,
+      "sha256": "17b147b764bdd605932c4102a8b98f4f25823f34ca3684db2b444fc95cff3922"
+    },
+    {
+      "quellpfad": "/home/user/skills/canvas-react/references/nucleo-icons.txt",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_canvas-react_references_nucleo-icons.txt",
+      "bytes": 48859,
+      "sha256": "ce76ae158246755c3422f6c9a10259a4b264bfb04d1f6239c936e24933308d67"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/python/library/activate.sh",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_data-analysis_python_library_activate.sh",
+      "bytes": 2509,
+      "sha256": "9d4231909ab44b0db4f3c0a015d23e888176ee2790b88561944f0f15db262359"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/python/library/bundles/requirements.txt",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_data-analysis_python_library_bundles_requirements.txt",
+      "bytes": 63280,
+      "sha256": "c07d1efdeb6245f522a96523a45d8e2e21e96f54508d86be5a99e9b51bd7c0b2"
+    },
+    {
+      "quellpfad": "/home/user/skills/data-analysis/python/library/startup/sitecustomize.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_data-analysis_python_library_startup_sitecustomize.py",
+      "bytes": 663,
+      "sha256": "62402430104c2694745f773552909a1ab672b5caba91edad4ec3995ecdfcaad6"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/activate.sh",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_activate.sh",
+      "bytes": 2830,
+      "sha256": "d92d6eb728c8cb77fc5fc015aa13ea2ddcb970c313faa2056b26e48269c5cc38"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/bundles/requirements.txt",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_bundles_requirements.txt",
+      "bytes": 29548,
+      "sha256": "111856fc8ec5058af8ddd71dc5d65c09fbf238adcd7578057eedb6342c11df0d"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/animation_ops.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_animation_ops.py",
+      "bytes": 48677,
+      "sha256": "ec2f4cc16b1e650095438cfead89be694d4b38d1cb17b5995bb0cd45771181be"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/auto_embed.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_auto_embed.py",
+      "bytes": 3251,
+      "sha256": "32ffd59851ff9f1bd115866548497e266e0888e48ffc283e9806740bba567387"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/deck_checks.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_deck_checks.py",
+      "bytes": 3565,
+      "sha256": "5179f56379fdd895212238d48a854ff74fb29917cfa84f69fe33ccac2ad1ef6b"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/embed_fonts.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_embed_fonts.py",
+      "bytes": 17410,
+      "sha256": "a79f48ab7b01b66f31aa8f3e34db31bcccc98e6b7df5dffa21d2c7312e2e5398"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/__init__.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams___init__.py",
+      "bytes": 14704,
+      "sha256": "054b833e914ef7a78bbd303d2ce9952535797354207c5220c34ee7682afe3ce6"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/checks.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams_checks.py",
+      "bytes": 9445,
+      "sha256": "1a1c3665262a99c72ab907cd6603fbd0426b00ff715dbf50947e49eaaa10a799"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/layout.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams_layout.py",
+      "bytes": 41628,
+      "sha256": "5c03e9610dd2adfaec4a235d9786d0db61b64d2c7ea039c7a506db479aecf107"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/measure.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams_measure.py",
+      "bytes": 7591,
+      "sha256": "ac107a3e800f1d52e2fcc7138c9e5dc844a2a75dfc86d0431919c049b257fb6d"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/shapes.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams_shapes.py",
+      "bytes": 42177,
+      "sha256": "88e94a26259c161648d85f9093017feca3612a7ae42e150e5d694c95826f303f"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/source.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams_source.py",
+      "bytes": 25167,
+      "sha256": "eaa5a1bf1d29f8d12943b08aa4aed0389a3200789c4e5c97dd98c5f7d1883acd"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/pptx_diagrams/theme.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_pptx_diagrams_theme.py",
+      "bytes": 11362,
+      "sha256": "0fcb34da0836168cd76f2446051418127d0eb614e34f90a8a3fa91a767daf8d9"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/slide_ops.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_slide_ops.py",
+      "bytes": 14961,
+      "sha256": "3a4b67d9dfa97b0fa96a54f77312a38c86a61a97349da72d051a6f0cd508d935"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/python/template_ops.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_python_template_ops.py",
+      "bytes": 36284,
+      "sha256": "a5e36e3dafab0b9a475a78930a17acc7f3dfe6813efea06365fc2a2443a9880b"
+    },
+    {
+      "quellpfad": "/home/user/skills/presentation-builder/runtime/library/startup/sitecustomize.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_presentation-builder_runtime_library_startup_sitecustomize.py",
+      "bytes": 751,
+      "sha256": "d158c7ea2edd6095bb9481b52583eeb580259c04f5a7eb8c6fccfee24734961e"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/activate.sh",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_spreadsheet-builder_activate.sh",
+      "bytes": 2516,
+      "sha256": "46b5f974d17c49e26f9af63c3dfd1e3c1ba611b312ff46d73e4c7ab94f5f779b"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/runtime/library/bundles/requirements.txt",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_spreadsheet-builder_runtime_library_bundles_requirements.txt",
+      "bytes": 20747,
+      "sha256": "270acd2e04be7db5de6505dabe466f7d7a2b69b9ba7162d68f7adfeb87e59d69"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/runtime/library/startup/sitecustomize.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_spreadsheet-builder_runtime_library_startup_sitecustomize.py",
+      "bytes": 663,
+      "sha256": "62402430104c2694745f773552909a1ab672b5caba91edad4ec3995ecdfcaad6"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/scripts/check_workbook.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_spreadsheet-builder_scripts_check_workbook.py",
+      "bytes": 613,
+      "sha256": "8382f680ca8b20b4ab99220f06a3c5b9e4402fe98470fa13ca3fb1d849634ee2"
+    },
+    {
+      "quellpfad": "/home/user/skills/spreadsheet-builder/spreadsheets/scripts/check_workbook.py",
+      "zielordner": "99-nicht-importieren",
+      "zielname": "plattform_spreadsheet-builder_spreadsheets_scripts_check_workbook.py",
+      "bytes": 429,
+      "sha256": "707c48d97e2d59e60ff5065f847ff0548f9c6bbe4e933527d4df8552702aa6e6"
+    },
+    {
+      "quellpfad": "/home/user/INSTRUCTIONS.md + erzeugte Anleitung",
+      "zielordner": "paket-wurzel",
+      "zielname": "IMPORT-ANLEITUNG.md",
+      "bytes": 7372,
+      "sha256": "aed806951fc80192d1bc3acc3811ed6cb44fdadc48b53dd4d538401b49a889bd"
+    }
+  ]
+}
