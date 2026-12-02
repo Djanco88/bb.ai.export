@@ -1,0 +1,27 @@
+---
+name: 66-6-intel-knowledge-cache
+description: "Projektanweisung 66-6-Intel Knowledge Cache v1.0: Intel-Technologien als Knoten mit je drei Ebenen (Wissen, Entwicklung, Ist-Datenbank); Sektionen AV, AI und darüber hinaus; Team 3 Entwickler plus Lvl-7-Head-of-Mind; Verifikations- und Abnahmekriterien; Startbestand aus Intel-Arc-OpenVINO-Ist-Daten"
+display_name: "66-6-Intel Knowledge Cache (Projektanweisung)"
+---
+
+# 66-6-Intel Knowledge Cache (Projektanweisung)
+
+Ziel: ein dauerhafter Cache, in dem jede Intel-Technologie ein Knotenpunkt ist mit je drei Ebenen: Wissen (Definition, Quellen), Entwicklung (Setup-Routen, Konfiguration) und Ist-Datenbank (verifizierte Stände, Messwerte, Fallstricke mit Herkunftskennzeichnung). Abdeckung AV (QuickSync, oneVPL, Media, Display), AI (OpenVINO-Familie OVMS/GenAI/Base/Toolkit/Optimum-CLI, NPU, AMX, llama.cpp/Vulkan), Hardware (Core Ultra, Arc), Virtualisierung (SR-IOV, compute-runtime, Proxmox, Hyper-V) und darüber hinaus (Netz, Speicher, Thunderbolt, vPro).
+
+- [Projektanweisung v1.0 (Volltext)](./projektanweisung.md)
+- [Knotenverzeichnis (AI, Virtualisierung, Hardware, AV-Beginn; Stand 25.11.2026)](./knoten/KNOWLEDGE.md)
+
+Kernpunkte:
+
+- Knotenmodell: Knoten-ID-Schema INTEL.<BEREICH>.<TECHNOLOGIE>, drei Ebenen je Knoten, Kanten als Abhängigkeitsliste, Status LEER/IN_ARBEIT/VERIFIZIERT/DATENLÜCKE. Formatänderungen nur mit Freigabe des Head of Mind.
+- Team: Head of Mind Lvl 7 (Architektur, Formatfreigabe, Belegkonflikt-Entscheidung, Abnahme) plus drei Entwickler: Plattform (Hardware, Virtualisierung, Treiber, Netz), AI-Stack (OpenVINO, Modelle, Messungen), AV-Stack und Datenbank (QuickSync/oneVPL, Cache-Struktur, Reports).
+- Verifikation: Herkunftskennzeichnung je Angabe ([Quelle:], [Messwert], [Berechnet], [Annahme], [DATENLÜCKE: ...]); Belegstatus belegt/umstritten/unbelegt/Annahme/Legende; DATENLÜCKEN sichtbar halten.
+- Startbestand (belegt, siehe [Intel Arc AI / OpenVINO](../intel-arc-openvino-ai/KNOWLEDGE.md)): Arc Pro B60 mit SR-IOV-Plan, Core Ultra 7 270K Plus, Proxmox VE 9.2, OVMS 2026.4.1, GenAI 2026.4.1.0, Podman 5.8.2/Quadlet, Mistral-7B- und Nemo-12B-INT4-Modelle.
+- Meilensteine: M0 Format/Struktur, M1 Import Ist-Daten, M2 AV-Sektion, M3 Sektion darüber hinaus plus Kantenprüfung, M4 Abnahme-Review durch Head of Mind.
+- DATENLÜCKEN initial: OpenVINO Base/Toolkit/Optimum-CLI-Versionen, VF-GPU-Pfad A/B und Token-Raten, komplette AV-Sektion, Netz-/Speicher-/Thunderbolt-/vPro-Knoten.
+
+- Landkarte-Reihenfolge (Vorgabe 24.11.2026): 1. AV/Media, 2. AI, 3. Virtualisierung/OS, 4. Workstation-Lasten, 5. Gaming/Rest (Mining nur bei Relevanz), 6. Hardware/Plattform, 7. darüber hinaus, 8. Nebenstränge.
+- Antwortanker (Projektregel, Nutzerangabe 25.11.2026): erste und letzte Zeile jeder Antwort 💎ℹ️🔵, sonst kein Text in diesen Zeilen; Ausnahme zur Emoji-Regel. Gilt für die Intel-Chats dieses Projekts.
+- Aktualisierungsroutine (Abschnitt 7): am 1. und 15. jedes Monats Prüfung auf neue Hersteller-Daten über Intel-Dokumentation (ARK, Driver Releases), GitHub-Releases (z. B. intel/compute-runtime, oneapi-src), DeepWiki und Tavily/Web-Suche; Prüflauf-Vermerk je Knoten auch bei „keine Änderung"; alte Stände mit Gültigkeitsdatum fortführen (24.11.2026).
+
+Status: Anweisung v1.0 fertig (24.11.2026), Workload-Reihenfolge-Fassung (AV, AI, Virtualisierung, Workstation, Gaming/Rest) mit Endverifikation am 24.11.2026; erweitert um die Abdeckung Consumer bis Datacenter und um Neben- und Satellitenstränge gemäß Nutzer-Vorgaben; Kürzung und Umstellungen ohne Inhaltsverlust. Erster M1-Teilschritt umgesetzt am 25.11.2026: Knotenverzeichnis angelegt, AI-Sektion (OpenVINO-Familie OVMS/GenAI/Base/Toolkit, Optimum-CLI, llama.cpp, INT4-Modelle) mit Nutzerfreigabe importiert und per DeepWiki geprüft. Gleichzeitig erweitert: Sektion Virtualisierung/OS (SR-IOV, Proxmox VE 9.2, Podman/Quadlet, compute-runtime/Level Zero), Sektion Hardware/Plattform (Arc Pro B60, Core Ultra 7 270K Plus), M2-Beginn AV (definitionell, sichtbare DATENLÜCKEN) und Ökosystem-Knoten (GitHub-Organisationsübersicht openvinotoolkit, Integrations-Doku 2025.4, beide Abruf 25.11.2026). Offen: M3-M4, Optimum-CLI-Version, eigene Einsatzstände Base/Toolkit/Optimum-CLI/compute-runtime, VF-GPU-Pfad A/B und Token-Raten, AV-Ist-Daten, Netz-/Speicher-/Thunderbolt-Knoten. Team-Besetzung und Knotenzahlen sind Vorgaben des Nutzers; konkrete Personen nicht zugeordnet. Schwesterprojekte: 66-6-6 NVIDIA Knowledge Hub, 66-6-66 AMD Knowledge Base. Zuwachs 26.11.2026 (Import aus dem Board-Projekt-Chat global #011 mit Nutzerfreigabe): neue Knoten INTEL.BOARD.MATX-1851-MARKT (mATX-Markt Sockel 1851, H810 bis Industrieklasse, Marktsnapshot mit Tagespreisen) und INTEL.PCH.SERIES-800 (VT-d/vPro/ECC/ACS-Lage der 800er-Chipsatzfamilie inklusive SR-IOV-IOMMU-Betriebsbeleg des Racks); Ergänzungen in den Knoten Core Ultra 7 270K Plus (vPro ja, ECC ja, PCIe-Konfigurationen) und SR-IOV (ACS-/AMT-/NIC-Kontext); die frühere vPro-Datenlücke damit geschlossen, AMT-Abnahme je Board bleibt Teil der PCH knotenoffenen Punkte. Zuwachs 02.12.2026 (Import aus Chat Y global #024 mit Nutzerfreigabe, Chat danach gelöscht): neuer Knoten INTEL.NETZ.ETHERNET-NICS (Intel Ethernet Controller-Linie 82599 bis E830 mit SR-IOV-Zahlen, E610 als direkter X550-Nachfolger, Marktsnapshot Argus/X550-T2/X710-T2L); die Netz-Restsektion damit begonnen, die SR-IOV-Netzwerkpfad-Datenlücke des Knotens INTEL.PCH.SERIES-800 geschlossen; offen in der Netz-Sektion: I225/I226, VF-Zahlen E610/XXV710/E830, E810-PCIe-Generation.
