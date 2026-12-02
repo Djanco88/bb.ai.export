@@ -247,3 +247,4 @@ fec0:0:0:ffff::3%1 (unverschlüsselt)
 Verbindung (IPv4/IPv6):	Getrennt
 
 Automatische Proxy-Erkennung:	Ein
+
