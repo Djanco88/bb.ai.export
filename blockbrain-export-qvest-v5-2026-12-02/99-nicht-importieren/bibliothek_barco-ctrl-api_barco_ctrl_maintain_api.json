@@ -1,0 +1,3975 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Barco CTRL Maintain API",
+    "description": "The Maintain API allows you to read the state and configuration of your Barco CTRL setup. You will typically use this API to either retrieve any compliance or security related information or to update the system based on the current state information.",
+    "version": "1.4.0",
+    "contact": {}
+  },
+  "servers": [
+    {
+      "url": "/api/maintain/v1"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Certificates",
+      "description": "Endpoints for managing certificates"
+    },
+    {
+      "name": "Clients",
+      "description": "Endpoints for client configuration, registration, and management"
+    },
+    {
+      "name": "Groups",
+      "description": "Endpoints for creating, updating, and managing user groups"
+    },
+    {
+      "name": "LDAP",
+      "description": "Endpoints for configuring and managing LDAP integration"
+    },
+    {
+      "name": "RealmSettings",
+      "description": "Endpoints for managing IAM realm settings and configurations"
+    },
+    {
+      "name": "Roles",
+      "description": "Endpoints for creating, updating, and managing user roles"
+    },
+    {
+      "name": "Security",
+      "description": "Endpoints for managing system security"
+    },
+    {
+      "name": "System",
+      "description": "Endpoints for system-level configurations and monitoring"
+    },
+    {
+      "name": "Users",
+      "description": "Endpoints for user account management and related operations"
+    },
+    {
+      "name": "Version",
+      "description": "Endpoints that return version information"
+    },
+    {
+      "name": "Compliance Settings",
+      "description": "Audit and Log Server settings GET only APIs"
+    },
+    {
+      "name": "Devices",
+      "description": "Endpoints for managing devices"
+    }
+  ],
+  "paths": {
+    "/iam/settings/password-policy": {
+      "get": {
+        "description": "Get password policy of the OCS realm.\n\n &#x26A0; This endpoint requires the Compliance Reporting license",
+        "operationId": "RealmSettingsV1Controller_getPasswordPolicy_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponsePasswordPolicyV1DTO"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "RealmSettings"
+        ]
+      }
+    },
+    "/iam/settings/brute-force": {
+      "get": {
+        "description": "Get brute force settings of the OCS realm.\n\n &#x26A0; This endpoint requires the Compliance Reporting license",
+        "operationId": "RealmSettingsV1Controller_getBruteForceSettings_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseBruteForceV1DTO"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "RealmSettings"
+        ]
+      }
+    },
+    "/iam/users": {
+      "get": {
+        "description": "Returns paginated list of users.",
+        "operationId": "UsersV1Controller_getUsers_v1",
+        "parameters": [
+          {
+            "name": "embed[]",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "passwordCreatedTimestamp",
+                  "lastLoginTimestamp",
+                  "bruteForceStatus",
+                  "roles",
+                  "directRoles",
+                  "groups"
+                ]
+              }
+            }
+          },
+          {
+            "name": "search",
+            "required": false,
+            "in": "query",
+            "description": "Generic search across user fields",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "username",
+            "required": false,
+            "in": "query",
+            "description": "Search by username",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "email",
+            "required": false,
+            "in": "query",
+            "description": "Search by email",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "firstName",
+            "required": false,
+            "in": "query",
+            "description": "Search by first name",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "lastName",
+            "required": false,
+            "in": "query",
+            "description": "Search by last name",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "required": false,
+            "in": "query",
+            "description": "Refers to the page that should be shown. To retrieve the next page you set this parameter to the value of meta.nextPageToken returned in the previous response",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "required": false,
+            "in": "query",
+            "description": "Limits the number of results per page. Default value : 25",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginatedUsersV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": [
+                        {
+                          "id": "23bb9d1c-8d08-4749-b992-1c49b0a4050f",
+                          "username": "admin",
+                          "createdTimestamp": 1744655762328,
+                          "enabled": true,
+                          "externalManaged": false,
+                          "status": {
+                            "bruteForceStatus": {
+                              "failedLoginNotBefore": 0,
+                              "numFailures": 0,
+                              "numTemporaryLockouts": 0,
+                              "disabled": false,
+                              "lastFailureTimestamp": 0
+                            }
+                          }
+                        },
+                        {
+                          "id": "83865245-92a2-4080-8d7d-9635f79fd740",
+                          "username": "john",
+                          "createdTimestamp": 1744963677299,
+                          "enabled": true,
+                          "externalManaged": false,
+                          "status": {
+                            "bruteForceStatus": {
+                              "failedLoginNotBefore": 0,
+                              "numFailures": 0,
+                              "numTemporaryLockouts": 0,
+                              "disabled": false,
+                              "lastFailureTimestamp": 0
+                            }
+                          }
+                        },
+                        {
+                          "id": "e0422a1e-c0aa-4c6d-a284-30b9b0db03bf",
+                          "username": "lars",
+                          "createdTimestamp": 1744968983601,
+                          "enabled": true,
+                          "externalManaged": false,
+                          "status": {
+                            "bruteForceStatus": {
+                              "failedLoginNotBefore": 0,
+                              "numFailures": 0,
+                              "numTemporaryLockouts": 0,
+                              "disabled": false,
+                              "lastFailureTimestamp": 0
+                            }
+                          }
+                        }
+                      ],
+                      "meta": {
+                        "count": 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Users"
+        ]
+      }
+    },
+    "/iam/groups": {
+      "get": {
+        "description": "Returns paginated list of groups.",
+        "operationId": "GroupsV1Controller_getGroups_v1",
+        "parameters": [
+          {
+            "name": "embed[]",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "roles"
+                ]
+              }
+            }
+          },
+          {
+            "name": "search",
+            "required": false,
+            "in": "query",
+            "description": "Generic search",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "required": false,
+            "in": "query",
+            "description": "Refers to the page that should be shown. To retrieve the next page you set this parameter to the value of meta.nextPageToken returned in the previous response",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "required": false,
+            "in": "query",
+            "description": "Limits the number of results per page. Default value : 25",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginatedGroupV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": [
+                        {
+                          "id": "b641d3cc-9142-4a8d-88f5-1db6dbb9537c",
+                          "name": "Operators",
+                          "path": "/Operators"
+                        },
+                        {
+                          "id": "e10c2bb1-702b-4ab0-90a7-2f6adb93e72b",
+                          "name": "Supervisors",
+                          "path": "/Supervisors"
+                        },
+                        {
+                          "id": "4526bf69-01c2-4d7e-9427-6ffc066f3be0",
+                          "name": "Trainees",
+                          "path": "/Trainees"
+                        }
+                      ],
+                      "meta": {
+                        "count": 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Groups"
+        ]
+      }
+    },
+    "/iam/roles": {
+      "get": {
+        "description": "Returns paginated list of roles.",
+        "operationId": "RolesV1Controller_getRoles_v1",
+        "parameters": [
+          {
+            "name": "embed[]",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "composite"
+                ]
+              }
+            }
+          },
+          {
+            "name": "pageToken",
+            "required": false,
+            "in": "query",
+            "description": "Refers to the page that should be shown. To retrieve the next page you set this parameter to the value of meta.nextPageToken returned in the previous response",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "required": false,
+            "in": "query",
+            "description": "Limits the number of results per page. Default value : 25",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginatedRolesV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": [
+                        {
+                          "description": "Admin role",
+                          "composite": true,
+                          "id": "dcd5de60-b2e2-4ad5-8915-d5ca338bd1cd",
+                          "name": "Admin"
+                        },
+                        {
+                          "description": "Operator role",
+                          "composite": true,
+                          "id": "d4bac4f6-e551-4e04-abcf-8f8afc37259a",
+                          "name": "Operator"
+                        }
+                      ],
+                      "meta": {
+                        "count": 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Roles"
+        ]
+      }
+    },
+    "/iam/clients": {
+      "get": {
+        "description": "Return paginated list of clients.",
+        "operationId": "ClientsV1Controller_getClients_v1",
+        "parameters": [
+          {
+            "name": "pageToken",
+            "required": false,
+            "in": "query",
+            "description": "Refers to the page that should be shown. To retrieve the next page you set this parameter to the value of meta.nextPageToken returned in the previous response",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "required": false,
+            "in": "query",
+            "description": "Limits the number of results per page. Default value : 25",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "embed[]",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "createdTimestamp",
+                  "lastSecretRotationTimestamp",
+                  "lastLoginTimestamp"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginatedClientsV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": [
+                        {
+                          "id": "1e5c7e37-d16b-4947-a0cb-ac9ea1960082",
+                          "clientId": "myclient",
+                          "name": "",
+                          "standardFlowEnabled": false,
+                          "implicitFlowEnabled": false,
+                          "directAccessGrantsEnabled": false,
+                          "serviceAccountsEnabled": true,
+                          "roles": [
+                            {
+                              "id": "36662c63-1b35-4d0a-ba19-02383fd9ee5f",
+                              "name": "default-roles-ocs"
+                            },
+                            {
+                              "id": "dcd5de60-b2e2-4ad5-8915-d5ca338bd1cd",
+                              "name": "Admin"
+                            }
+                          ],
+                          "lastSecretRotationTimestamp": 1739801245369
+                        }
+                      ],
+                      "meta": {
+                        "count": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Clients"
+        ]
+      }
+    },
+    "/iam/clients/{id}": {
+      "get": {
+        "description": "Get client by id.",
+        "operationId": "ClientsV1Controller_getClient_v1",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "required": false,
+            "in": "query",
+            "description": "Refers to the page that should be shown. To retrieve the next page you set this parameter to the value of meta.nextPageToken returned in the previous response",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "required": false,
+            "in": "query",
+            "description": "Limits the number of results per page. Default value : 25",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "embed[]",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "createdTimestamp",
+                  "lastSecretRotationTimestamp",
+                  "lastLoginTimestamp"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseClientsV1DTO"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Resource not found",
+                    "value": {
+                      "error": {
+                        "statusCode": 404,
+                        "error": "Not Found",
+                        "message": "The requested resource was not found."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Clients"
+        ]
+      }
+    },
+    "/iam/federation/ldap/{id}": {
+      "get": {
+        "description": "Returns an LDAP configuration.",
+        "operationId": "LdapV1Controller_getLDAPConfig_v1",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseLdapV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": {
+                        "id": "b8b00b88-8b2d-4e1e-8ccd-23a82e3b2467",
+                        "allowKerberosAuthentication": false,
+                        "bindDn": "CN=LDAPUser,OU=Users,OU=Example,DC=example,DC=com",
+                        "cachePolicy": "DEFAULT",
+                        "changedSyncPeriod": "3600",
+                        "connectionPooling": false,
+                        "connectionUrl": "ldap://ldapserver05.example.com:389",
+                        "customUserSearchFilter": "",
+                        "editMode": "READ_ONLY",
+                        "importEnabled": false,
+                        "name": "LDAP",
+                        "pagination": false,
+                        "rdnLDAPAttribute": "cn",
+                        "searchScope": "1",
+                        "startTls": false,
+                        "syncRegistrations": false,
+                        "trustEmail": false,
+                        "useKerberosForPasswordAuthentication": false,
+                        "usePasswordModifyExtendedOp": false,
+                        "useTruststoreSpi": "always",
+                        "usernameLDAPAttribute": "uid",
+                        "usersDn": "OU=Users,OU=Example,DC=example,DC=com",
+                        "validatePasswordPolicy": false,
+                        "vendor": "ACTIVE_DIRECTORY"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Resource not found",
+                    "value": {
+                      "error": {
+                        "statusCode": 404,
+                        "error": "Not Found",
+                        "message": "The requested resource was not found."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "LDAP"
+        ]
+      }
+    },
+    "/iam/federation/ldap": {
+      "get": {
+        "description": "Returns list of LDAP configurations.\n\n &#x26A0; This endpoint requires the Compliance Reporting license",
+        "operationId": "LdapV1Controller_getLDAPConfigs_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NonPaginatedLdapV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": [
+                        {
+                          "id": "b8b00b88-8b2d-4e1e-8ccd-23a82e3b2467",
+                          "allowKerberosAuthentication": false,
+                          "bindDn": "CN=LDAPUser,OU=Users,OU=Example,DC=example,DC=com",
+                          "cachePolicy": "DEFAULT",
+                          "changedSyncPeriod": "3600",
+                          "connectionPooling": false,
+                          "connectionUrl": "ldap://ldapserver05.example.com:389",
+                          "customUserSearchFilter": "",
+                          "editMode": "READ_ONLY",
+                          "importEnabled": false,
+                          "name": "LDAP",
+                          "pagination": false,
+                          "rdnLDAPAttribute": "cn",
+                          "searchScope": "1",
+                          "startTls": false,
+                          "syncRegistrations": false,
+                          "trustEmail": false,
+                          "useKerberosForPasswordAuthentication": false,
+                          "usePasswordModifyExtendedOp": false,
+                          "useTruststoreSpi": "always",
+                          "usernameLDAPAttribute": "uid",
+                          "usersDn": "OU=Users,OU=Example,DC=example,DC=com",
+                          "validatePasswordPolicy": false,
+                          "vendor": "ACTIVE_DIRECTORY"
+                        }
+                      ],
+                      "meta": {
+                        "count": 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "LDAP"
+        ]
+      }
+    },
+    "/certificates/public": {
+      "get": {
+        "description": "Get public certificate",
+        "operationId": "CertificatesV1Controller_getPublicCertificate_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Public Certificate",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicCertificateV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": {
+                        "subject": "CN=barco-ctrl",
+                        "issuer": "CN=barco-ctrl",
+                        "serial": "63045403063037997470323706184744268532247816806",
+                        "validityStart": "2025-04-14",
+                        "validityEnd": "2045-04-09",
+                        "altNames": [],
+                        "chain": [
+                          {
+                            "subject": "CN=barco-ctrl",
+                            "issuer": "CN=barco-ctrl"
+                          }
+                        ],
+                        "sha256": "733dd9a22b67e127a4a129cb26d2cd9f4572b99e4d61ebdf15a0a06a8e09afe2",
+                        "selfSigned": true,
+                        "fqdnInSan": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Certificates"
+        ]
+      }
+    },
+    "/certificates/trust-store": {
+      "get": {
+        "description": "Get trust store",
+        "operationId": "CertificatesV1Controller_getTrustStore_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Trust store",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrustStoreV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": [
+                        {
+                          "subject": "CN=SwissSign Gold CA - G2,O=SwissSign AG,C=CH",
+                          "issuer": "CN=SwissSign Gold CA - G2,O=SwissSign AG,C=CH",
+                          "serial": "13492815561806991280",
+                          "validityStart": "2006-10-25",
+                          "validityEnd": "2036-10-25",
+                          "altNames": [],
+                          "certId": "0f6e24ac858547f388d1c145abad68f8",
+                          "targets": []
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Certificates"
+        ]
+      }
+    },
+    "/certificates/trust-store/{id}": {
+      "get": {
+        "description": "Get trust store certificate",
+        "operationId": "CertificatesV1Controller_getTrustStoreCertificate_v1",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Trust store",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrustStoreCertificateV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": {
+                        "subject": "CN=SwissSign Gold CA - G2,O=SwissSign AG,C=CH",
+                        "issuer": "CN=SwissSign Gold CA - G2,O=SwissSign AG,C=CH",
+                        "serial": "13492815561806991280",
+                        "validityStart": "2006-10-25",
+                        "validityEnd": "2036-10-25",
+                        "altNames": [],
+                        "certId": "0f6e24ac858547f388d1c145abad68f8",
+                        "targets": []
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Resource not found",
+                    "value": {
+                      "error": {
+                        "statusCode": 404,
+                        "error": "Not Found",
+                        "message": "The requested resource was not found."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Certificates"
+        ]
+      }
+    },
+    "/system/status": {
+      "get": {
+        "description": "Get system status",
+        "operationId": "SystemV1Controller_getSystemStatus_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "System status",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SystemStatusV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": {
+                        "id": "sas-050-2530029817",
+                        "status": "running",
+                        "version": "1.10.0",
+                        "uptime": 6346
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "System"
+        ]
+      }
+    },
+    "/system": {
+      "get": {
+        "description": "Get system configuration",
+        "operationId": "SystemV1Controller_getSystemConfiguration_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "System configuration",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SystemConfigurationResponseV1DTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": {
+                        "timeZone": "Europe/London",
+                        "locale": "en-US"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "System"
+        ]
+      }
+    },
+    "/system/security": {
+      "patch": {
+        "description": "Sets system security properties.",
+        "operationId": "SecurityV1Controller_patchSystemSecurityConfiguration_v1",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SystemSecurityConfigurationDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": ""
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Security"
+        ]
+      },
+      "get": {
+        "description": "Get system security properties.",
+        "operationId": "SecurityV1Controller_getSystemSecurityConfiguration_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "System security properties",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SystemSecurityConfigurationResponseDTO"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Security"
+        ]
+      }
+    },
+    "/version": {
+      "get": {
+        "description": "Get API version",
+        "operationId": "VersionV1Controller_getVersion_v1",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseVersionDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "",
+                    "value": {
+                      "data": {
+                        "version": "1.4.0"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "Version"
+        ]
+      }
+    },
+    "/audit/settings": {
+      "get": {
+        "summary": "Get all audit configuration",
+        "description": "Get all audit configuration &#x26A0; This endpoint requires the Compliance Reporting license",
+        "operationId": "getAuditConfigs",
+        "tags": [
+          "Compliance Settings"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceAuditConfigs"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          },
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/logserver/settings": {
+      "get": {
+        "summary": "Get all log configuration",
+        "description": "Get all log configurations",
+        "operationId": "getLogServerConfigs",
+        "tags": [
+          "Compliance Settings"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplianceAuditConfigs"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          },
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/devices": {
+      "get": {
+        "description": "Get device information of all devices added to this CTRL system",
+        "operationId": "DevicesV1Controller_getDevices",
+        "parameters": [
+          {
+            "name": "embed[]",
+            "required": false,
+            "in": "query",
+            "description": "Additional data to embed in the response. Multiple values can be specified. &#x26A0; These options require the Compliance Reporting license",
+            "schema": {
+              "example": [
+                "listeningPorts",
+                "multicastIPs"
+              ],
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "listeningPorts",
+                  "multicastIPs"
+                ]
+              }
+            }
+          },
+          {
+            "name": "pageToken",
+            "required": false,
+            "in": "query",
+            "description": "Refers to the page that should be shown. To retrieve the next page you set this parameter to the value of meta.nextPageToken returned in the previous response",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "required": false,
+            "in": "query",
+            "description": "Limits the number of results per page. Default value : 25",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved devices",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginatedDevicesV1DTO"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query parameters",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Missing authentication",
+                    "value": {
+                      "error": {
+                        "statusCode": 401,
+                        "error": "Unauthorized",
+                        "message": "Authentication credentials are missing or invalid."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Insufficient permissions",
+                    "value": {
+                      "error": {
+                        "statusCode": 403,
+                        "error": "Forbidden",
+                        "message": "You do not have permission to access this resource."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponseDTO"
+                },
+                "examples": {
+                  "example_1": {
+                    "summary": "Unexpected error",
+                    "value": {
+                      "error": {
+                        "statusCode": 500,
+                        "error": "Internal Server Error",
+                        "message": "An unexpected error occurred."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": [
+              "openid"
+            ]
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get all devices in the system.",
+        "tags": [
+          "Devices"
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "PasswordPolicyV1DTO": {
+        "type": "object",
+        "properties": {
+          "digits": {
+            "type": "number",
+            "description": "Amount of digits required in password"
+          },
+          "forceExpiredPasswordChange": {
+            "type": "number",
+            "description": "Number of days after which the password expires and must be changed"
+          },
+          "hashIterations": {
+            "type": "number",
+            "description": "Number of iterations applied by the hashing algorithm."
+          },
+          "hashingAlgorithm": {
+            "type": "string",
+            "description": "Hashing algorithm applied on the credentials."
+          },
+          "length": {
+            "type": "number",
+            "description": "Minimum length of the password"
+          },
+          "lowerCase": {
+            "type": "number",
+            "description": "Amount of lower case characters required in password"
+          },
+          "maxAuthAge": {
+            "type": "number",
+            "description": "The maximum allowed time in seconds since the last authentication before requiring re-authentication"
+          },
+          "maxLength": {
+            "type": "number",
+            "description": "Max length of the password"
+          },
+          "notEmail": {
+            "type": "boolean",
+            "description": "Should the password be different from the email"
+          },
+          "notUsername": {
+            "type": "boolean",
+            "description": "Indicates if the username should not be part of the password"
+          },
+          "passwordHistory": {
+            "type": "number",
+            "description": "Indicates how many old passwords should not be reused"
+          },
+          "specialChars": {
+            "type": "number",
+            "description": "Amount of special characters required in password"
+          },
+          "upperCase": {
+            "type": "number",
+            "description": "Amount of upper case characters required in password"
+          }
+        }
+      },
+      "ResponsePasswordPolicyV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/PasswordPolicyV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "ErrorDTO": {
+        "type": "object",
+        "properties": {
+          "statusCode": {
+            "type": "number",
+            "description": "HTTP status code"
+          },
+          "error": {
+            "type": "string",
+            "description": "Error status"
+          },
+          "message": {
+            "type": "string",
+            "description": "Error description"
+          },
+          "errorCode": {
+            "type": "string",
+            "description": "Optional error code"
+          }
+        },
+        "required": [
+          "statusCode",
+          "error"
+        ]
+      },
+      "ErrorResponseDTO": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "$ref": "#/components/schemas/ErrorDTO"
+          }
+        },
+        "required": [
+          "error"
+        ]
+      },
+      "BruteForceV1DTO": {
+        "type": "object",
+        "properties": {
+          "bruteForceProtected": {
+            "type": "boolean",
+            "description": "Is brute force protection enabled"
+          },
+          "failureFactor": {
+            "type": "number",
+            "description": "Number of login failures before temporary lockout",
+            "default": 7
+          },
+          "maxDeltaTimeSeconds": {
+            "type": "number",
+            "description": "Max time in seconds to reset failure count"
+          },
+          "maxFailureWaitSeconds": {
+            "type": "number",
+            "description": "Time in seconds to wait when user is locked out"
+          },
+          "minimumQuickLoginWaitSeconds": {
+            "type": "number",
+            "description": "Time in seconds to wait between quick logins"
+          },
+          "quickLoginCheckMilliSeconds": {
+            "type": "number",
+            "description": "Min time in milliseconds between logins, if failures happen quicker than this, user will be locked out."
+          },
+          "waitIncrementSeconds": {
+            "type": "number",
+            "description": "Time increment when temporary lockout has been reached",
+            "default": 60
+          }
+        },
+        "required": [
+          "bruteForceProtected",
+          "failureFactor",
+          "maxDeltaTimeSeconds",
+          "maxFailureWaitSeconds",
+          "minimumQuickLoginWaitSeconds",
+          "quickLoginCheckMilliSeconds",
+          "waitIncrementSeconds"
+        ]
+      },
+      "ResponseBruteForceV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/BruteForceV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "BruteForceStatusDTO": {
+        "type": "object",
+        "properties": {
+          "failedLoginNotBefore": {
+            "type": "number",
+            "description": "Time to wait until temporary lockout is ready"
+          },
+          "numFailures": {
+            "type": "number",
+            "description": "Number of login failures since last successful login"
+          },
+          "numTemporaryLockouts": {
+            "type": "number",
+            "description": "Number of temporary lockouts since last successful login"
+          },
+          "disabled": {
+            "type": "boolean",
+            "description": "Is user temporarily locked out"
+          },
+          "lastFailureTimestamp": {
+            "type": "number",
+            "description": "Timestamp of last failed login attempt"
+          }
+        },
+        "required": [
+          "failedLoginNotBefore",
+          "numFailures",
+          "numTemporaryLockouts",
+          "disabled",
+          "lastFailureTimestamp"
+        ]
+      },
+      "LastLoginTimestampDTO": {
+        "type": "object",
+        "properties": {
+          "CTRLSystem": {
+            "type": "number"
+          },
+          "CTRLWall": {
+            "type": "number"
+          },
+          "CTRLDesk": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "CTRLSystem",
+          "CTRLWall",
+          "CTRLDesk"
+        ]
+      },
+      "BaseGroupDTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Id of the group"
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of the group"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ]
+      },
+      "BaseRoleDTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The unique identifier of the role."
+          },
+          "name": {
+            "type": "string",
+            "description": "The name of the role."
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ]
+      },
+      "UserStatusV1DTO": {
+        "type": "object",
+        "properties": {
+          "bruteForceStatus": {
+            "description": "Brute force status of the user",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/BruteForceStatusDTO"
+              }
+            ]
+          },
+          "lastLoginTimestamp": {
+            "description": "Unix timestamp of last successful login",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/LastLoginTimestampDTO"
+              }
+            ]
+          },
+          "passwordCreatedTimestamp": {
+            "type": "number",
+            "description": "Unix timestamp of password creation/update"
+          },
+          "groups": {
+            "description": "Groups the user belongs to",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BaseGroupDTO"
+            }
+          },
+          "roles": {
+            "description": "List of composite user roles",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BaseRoleDTO"
+            }
+          },
+          "directRoles": {
+            "description": "List of directly assigned user roles (without inherited from groups)",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BaseRoleDTO"
+            }
+          }
+        }
+      },
+      "UserV1DTO": {
+        "type": "object",
+        "properties": {
+          "createdTimestamp": {
+            "type": "number",
+            "description": "Unix timestamp of user creation"
+          },
+          "email": {
+            "type": "string",
+            "description": "Email of the user"
+          },
+          "enabled": {
+            "type": "boolean",
+            "description": "Indicates if the user is enabled"
+          },
+          "externalManaged": {
+            "type": "boolean",
+            "description": "Is the user managed by an external provider."
+          },
+          "firstName": {
+            "type": "string",
+            "description": "Firstname of the user"
+          },
+          "id": {
+            "type": "string",
+            "description": "Id of the user"
+          },
+          "lastName": {
+            "type": "string",
+            "description": "Lastname of the user"
+          },
+          "username": {
+            "type": "string",
+            "description": "Name of the user"
+          },
+          "status": {
+            "description": "Status of the user",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserStatusV1DTO"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "username"
+        ]
+      },
+      "Meta": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "number"
+          },
+          "nextPageToken": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "count"
+        ]
+      },
+      "PaginatedUsersV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserV1DTO"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      },
+      "GroupV1DTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Id of the group"
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of the group"
+          },
+          "path": {
+            "type": "string",
+            "description": "Path of the group"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ]
+      },
+      "PaginatedGroupV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GroupV1DTO"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      },
+      "RolesV1DTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The unique identifier of the role."
+          },
+          "name": {
+            "type": "string",
+            "description": "The name of the role."
+          },
+          "description": {
+            "type": "string",
+            "description": "A brief description of the role."
+          },
+          "composite": {
+            "type": "boolean",
+            "description": "Indicates whether the role is a composite role.\nSub roles are roles that aggregate other roles."
+          },
+          "subRoles": {
+            "description": "A list of sub roles associated with this role.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BaseRoleDTO"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ]
+      },
+      "PaginatedRolesV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RolesV1DTO"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      },
+      "ClientsV1DTO": {
+        "type": "object",
+        "properties": {
+          "createdTimestamp": {
+            "type": "number",
+            "description": "Timestamp the api client was created"
+          },
+          "lastSecretRotationTimestamp": {
+            "type": "number",
+            "description": "Timestamp the password was created"
+          },
+          "lastLoginTimestamp": {
+            "type": "number",
+            "description": "Timestamp of the last login"
+          },
+          "id": {
+            "type": "string",
+            "description": "Internal unique identifier of the client"
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of the client"
+          },
+          "clientId": {
+            "type": "string",
+            "description": "Unique identifier for the client application used in authentication and authorization processes"
+          },
+          "baseUrl": {
+            "type": "string",
+            "description": "BaseUrl of the client"
+          },
+          "standardFlowEnabled": {
+            "type": "boolean",
+            "description": "Boolean which checks if the standard flow is enabled as part of the authentication flow"
+          },
+          "implicitFlowEnabled": {
+            "type": "boolean",
+            "description": "Boolean which checks if the implicit flow is enabled as part of the authentication flow"
+          },
+          "directAccessGrantsEnabled": {
+            "type": "boolean",
+            "description": "Boolean which checks if the directAccessGrants is enabled as part of the authentication flow"
+          },
+          "serviceAccountsEnabled": {
+            "type": "boolean",
+            "description": "Boolean which checks if the service accounts are enabled as part of the authentication flow"
+          },
+          "roles": {
+            "description": "Roles of the api client",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BaseRoleDTO"
+            }
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "PaginatedClientsV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ClientsV1DTO"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      },
+      "ResponseClientsV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/ClientsV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "LdapV1DTO": {
+        "type": "object",
+        "properties": {
+          "allowKerberosAuthentication": {
+            "type": "boolean",
+            "description": "Enable/disable HTTP authentication of users with SPNEGO/Kerberos tokens. The data about authenticated users will be provisioned from this LDAP server."
+          },
+          "batchSizeForSync": {
+            "type": "string",
+            "description": "Count of LDAP users to be imported from LDAP to Keycloak within a single transaction."
+          },
+          "bindDn": {
+            "type": "string",
+            "description": "DN of the LDAP admin, which will be used by Keycloak to access LDAP server."
+          },
+          "cachePolicy": {
+            "description": "Cache Policy for this storage provider. \"DEFAULT\" is whatever the default settings are for the global cache. \"EVICT_DAILY\" is a time of day every day that the cache will be invalidated. \"EVICT_WEEKLY\" is a day of the week and time the cache will be invalidated. \"MAX_LIFESPAN\" is the time in milliseconds that will be the lifespan of a cache entry.",
+            "enum": [
+              "DEFAULT",
+              "EVICT_DAILY",
+              "EVICT_WEEKLY",
+              "MAX_LIFESPAN",
+              "CACHE_POLICY"
+            ],
+            "type": "string"
+          },
+          "changedSyncPeriod": {
+            "type": "string",
+            "description": "Whether periodic synchronization of changed or newly created LDAP users to Keycloak should be enabled or not."
+          },
+          "connectionPooling": {
+            "type": "boolean",
+            "description": "Determines if Keycloak should use connection pooling for accessing LDAP server."
+          },
+          "connectionTimeout": {
+            "type": "string",
+            "description": "LDAP connection timeout in milliseconds."
+          },
+          "connectionUrl": {
+            "type": "string",
+            "description": "The LDAP connection URL."
+          },
+          "customUserSearchFilter": {
+            "type": "string",
+            "description": "Additional LDAP filter for filtering searched users. Leave this empty if you dont need an additional filter. Make sure that it starts with \"(\" and ends with \")\"."
+          },
+          "editMode": {
+            "description": "READ_ONLY is a read-only LDAP store. WRITABLE means data will be synced back to LDAP on demand. UNSYNCED means user data will be imported, but not synced back to LDAP.",
+            "enum": [
+              "READ_ONLY",
+              "WRITABLE",
+              "UNSYNCED"
+            ],
+            "type": "string"
+          },
+          "fullSyncPeriod": {
+            "type": "string",
+            "description": "Whether periodic full synchronization of LDAP users to Keycloak should be enabled or not."
+          },
+          "id": {
+            "type": "string",
+            "description": "Id of the LDAP configuration."
+          },
+          "importEnabled": {
+            "type": "boolean",
+            "description": "If true, LDAP users will be imported into the Keycloak DB and synced by the configured sync policies."
+          },
+          "name": {
+            "type": "string",
+            "description": "Display name of provider when linked in the Admin UI."
+          },
+          "pagination": {
+            "type": "boolean",
+            "description": "Whether the LDAP server supports pagination."
+          },
+          "rdnLDAPAttribute": {
+            "type": "string",
+            "description": "Name of the LDAP attribute, which is used as RDN (top attribute) of typical user DN. Usually its the same as the Username LDAP attribute, however it is not required. For example for Active directory, it is common to use \"cn\" as RDN attribute when username attribute might be \"sAMAccountName\"."
+          },
+          "readTimeout": {
+            "type": "string",
+            "description": "LDAP read timeout in milliseconds. This timeout applies for LDAP read operations."
+          },
+          "referral": {
+            "description": "Specifies if LDAP referrals should be followed or ignored. Please note that enabling referrals can slow down authentication as it allows the LDAP server to decide which other LDAP servers to use. This could potentially include untrusted servers.",
+            "enum": [
+              "follow",
+              "ignore"
+            ],
+            "type": "string"
+          },
+          "searchScope": {
+            "description": "For one level, the search applies only for users in the DNs specified by User DNs. For subtree, the search applies to the whole subtree. See LDAP documentation for more details.",
+            "enum": [
+              "1",
+              "2"
+            ],
+            "type": "string"
+          },
+          "startTls": {
+            "type": "boolean",
+            "description": "Encrypts the connection to LDAP using STARTTLS, which will disable connection pooling."
+          },
+          "syncRegistrations": {
+            "type": "boolean",
+            "description": "Sync Registrations."
+          },
+          "trustEmail": {
+            "type": "boolean",
+            "description": "If enabled, email provided by this provider is not verified even if verification is enabled for the realm."
+          },
+          "useKerberosForPasswordAuthentication": {
+            "type": "boolean",
+            "description": "Use Kerberos login module for authenticating username/password against Kerberos server instead of authenticating against LDAP server with Directory Service API."
+          },
+          "usePasswordModifyExtendedOp": {
+            "type": "boolean",
+            "description": "Use the LDAPv3 Password Modify Extended Operation (RFC-3062). The password modify extended operation usually requires that LDAP user already has password in the LDAP server. So when this is used with \"Sync Registrations\", it can be good to add also \"Hardcoded LDAP attribute mapper\" with randomly generated initial password."
+          },
+          "useTruststoreSpi": {
+            "description": "Specifies whether LDAP connection will use the Truststore SPI with the truststore configured in command-line options. \"Always\" means that it will always use it. \"Never\" means that it will not use it. Note that even if Keycloak truststore is not configured, the default java cacerts or certificate specified by \"javax.net.ssl.trustStore\" property will be used.",
+            "enum": [
+              "never",
+              "always"
+            ],
+            "type": "string"
+          },
+          "userObjectClasses": {
+            "type": "string",
+            "description": "All values of LDAP objectClass attribute for users in LDAP, divided by commas. For example: \"inetOrgPerson, organizationalPerson\". Newly created Keycloak users will be written to LDAP with all those object classes and existing LDAP user records are found just if they contain all those object classes."
+          },
+          "usernameLDAPAttribute": {
+            "type": "string",
+            "description": "Name of the LDAP attribute, which is mapped as Keycloak username. For many LDAP server vendors it can be \"uid\". For Active directory it can be \"sAMAccountName\" or \"cn\". The attribute should be filled for all LDAP user records you want to import from LDAP to Keycloak."
+          },
+          "usersDn": {
+            "type": "string",
+            "description": "Full DN of LDAP tree where your users are. This DN is the parent of LDAP users. It could be for example \"ou=users,dc=example,dc=com\" assuming that your typical user will have DN like \"uid=\"john\",ou=users,dc=example,dc=com\"."
+          },
+          "uuidLDAPAttribute": {
+            "type": "string",
+            "description": "Name of the LDAP attribute, which is used as a unique object identifier (UUID) for objects in LDAP. For many LDAP server vendors, it is \"entryUUID\"; however some are different. For example, for Active directory it should be \"objectGUID\". If your LDAP server does not support the notion of UUID, you can use any other attribute that is supposed to be unique among LDAP users in tree. For example \"uid\" or \"entryDN\"."
+          },
+          "validatePasswordPolicy": {
+            "type": "boolean",
+            "description": "Determines if Keycloak should validate the password with the realm password policy before updating it. For the case when users password is saved in LDAP, some Keycloak password policies will not work (Not Recently Used, Expire Password, Hashing Iterations, Hashing Algorithm) due the fact that Keycloak does not have direct control over the password storage. It is needed to enable password policies at the LDAP server layer if you want to leverage those password policies."
+          },
+          "vendor": {
+            "description": "LDAP vendor (provider).",
+            "enum": [
+              "ACTIVE_DIRECTORY",
+              "RED_HAT_DIRECTORY_SERVER",
+              "TIVOLI",
+              "NOVELL_EDIRECTORY",
+              "OTHER"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "bindDn",
+          "connectionUrl",
+          "id",
+          "rdnLDAPAttribute",
+          "usernameLDAPAttribute",
+          "usersDn"
+        ]
+      },
+      "ResponseLdapV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/LdapV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "CountMeta": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "count"
+        ]
+      },
+      "NonPaginatedLdapV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LdapV1DTO"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/CountMeta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      },
+      "CertificateChainV1DTO": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "The entity a certificate belongs to."
+          },
+          "issuer": {
+            "type": "string",
+            "description": "The entity that verified the information and signed the certificate"
+          }
+        },
+        "required": [
+          "subject",
+          "issuer"
+        ]
+      },
+      "PublicCertificateDataV1DTO": {
+        "type": "object",
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "description": "Unique fingerprint of the certificate."
+          },
+          "subject": {
+            "type": "string",
+            "description": "The entity a certificate belongs to."
+          },
+          "issuer": {
+            "type": "string",
+            "description": "The entity that verified the information and signed the certificate"
+          },
+          "serial": {
+            "type": "string",
+            "description": "Unique identifier of the certificate"
+          },
+          "validityStart": {
+            "type": "string",
+            "description": "The earliest time and date on which the certificate is valid."
+          },
+          "validityEnd": {
+            "type": "string",
+            "description": "The time and date past which the certificate is no longer valid."
+          },
+          "altNames": {
+            "description": "The alternate identifiers that can be secured with the certificate",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "chain": {
+            "description": "Sequence of digital certificates that connect the certificate back to a trusted root Certificate Authority (CA).",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CertificateChainV1DTO"
+            }
+          }
+        },
+        "required": [
+          "sha256",
+          "subject",
+          "issuer",
+          "serial",
+          "validityStart",
+          "validityEnd",
+          "altNames",
+          "chain"
+        ]
+      },
+      "PublicCertificateV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/PublicCertificateDataV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "TrustStoreCertificateDataV1DTO": {
+        "type": "object",
+        "properties": {
+          "certId": {
+            "type": "string",
+            "description": "Unique identifier of the trust store certificate."
+          },
+          "targets": {
+            "description": "Targets associated with the trust store certificate.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "subject": {
+            "type": "string",
+            "description": "The entity a certificate belongs to."
+          },
+          "issuer": {
+            "type": "string",
+            "description": "The entity that verified the information and signed the certificate"
+          },
+          "serial": {
+            "type": "string",
+            "description": "Unique identifier of the certificate"
+          },
+          "validityStart": {
+            "type": "string",
+            "description": "The earliest time and date on which the certificate is valid."
+          },
+          "validityEnd": {
+            "type": "string",
+            "description": "The time and date past which the certificate is no longer valid."
+          },
+          "altNames": {
+            "description": "The alternate identifiers that can be secured with the certificate",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "certId",
+          "subject",
+          "issuer",
+          "serial",
+          "validityStart",
+          "validityEnd",
+          "altNames"
+        ]
+      },
+      "TrustStoreV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "description": "Array of trust store certificates.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TrustStoreCertificateDataV1DTO"
+            }
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "TrustStoreCertificateV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/TrustStoreCertificateDataV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "SystemNodeV1DTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Device id of the node."
+          },
+          "connected": {
+            "type": "boolean",
+            "description": "Connected status of the node."
+          },
+          "role": {
+            "type": "string",
+            "description": "Cluster role of the node."
+          },
+          "joined": {
+            "type": "boolean",
+            "description": "Indicates if the node has joined the cluster."
+          },
+          "synced": {
+            "type": "boolean",
+            "description": "Indicates if the node is synced to the cluster"
+          }
+        },
+        "required": [
+          "id",
+          "connected",
+          "role",
+          "joined",
+          "synced"
+        ]
+      },
+      "SystemClusterV1DTO": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "description": "Status of the cluster."
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SystemNodeV1DTO"
+            }
+          }
+        },
+        "required": [
+          "status",
+          "nodes"
+        ]
+      },
+      "SystemStatusDataV1DTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Id of the primary node."
+          },
+          "status": {
+            "type": "string",
+            "description": "Status of the servers."
+          },
+          "version": {
+            "type": "string",
+            "description": "Version of the primary node."
+          },
+          "uptime": {
+            "type": "number",
+            "description": "Uptime of the primary node."
+          },
+          "cluster": {
+            "$ref": "#/components/schemas/SystemClusterV1DTO"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "version",
+          "uptime"
+        ]
+      },
+      "SystemStatusV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/SystemStatusDataV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "SystemConfigurationV1DTO": {
+        "type": "object",
+        "properties": {
+          "timeZone": {
+            "type": "string",
+            "description": "Configured time-zone of the server."
+          },
+          "locale": {
+            "type": "string",
+            "description": "Configured locale of the server."
+          }
+        },
+        "required": [
+          "timeZone",
+          "locale"
+        ]
+      },
+      "SystemConfigurationResponseV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/SystemConfigurationV1DTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "SystemSecurityConfigurationDTO": {
+        "type": "object",
+        "properties": {
+          "trustDevices": {
+            "description": "List of trusted devices",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "NGS-D320",
+                "OPS-xxx"
+              ]
+            }
+          }
+        },
+        "required": [
+          "trustDevices"
+        ]
+      },
+      "SystemSecurityConfigurationResponseDTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "description": "Device trust configuration response",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/SystemSecurityConfigurationDTO"
+              }
+            ]
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "VersionDTO": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "version"
+        ]
+      },
+      "ResponseVersionDTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/VersionDTO"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "AuditConfigResponse": {
+        "type": "object",
+        "required": [
+          "name",
+          "privacyAcked",
+          "enabled",
+          "siemType",
+          "siemConfig"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "example": "http://127.0.0.1:514"
+          },
+          "privacyAcked": {
+            "type": "boolean",
+            "example": true,
+            "description": "First time an audit config is made, the admin is asked to accept the privacy policy of CTRL. This flag indicates whether it has been acknowledged or not"
+          },
+          "enabled": {
+            "type": "boolean",
+            "example": true,
+            "description": "Indicates whether the audit is enabled or not"
+          },
+          "siemType": {
+            "type": "string",
+            "example": "SYSLOG",
+            "description": "Type of the SIEM server used for audit logging, only SYSLOG is supported for now"
+          },
+          "siemConfig": {
+            "type": "object",
+            "properties": {
+              "enableTLS": {
+                "type": "boolean",
+                "example": false,
+                "description": "Indicates if the TLS transport protocol is enabled or not"
+              },
+              "serverURL": {
+                "type": "string",
+                "format": "uri",
+                "example": "http://127.0.0.1"
+              },
+              "serverPort": {
+                "type": "integer",
+                "example": 514
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "RFC5424",
+                  "RFC3164"
+                ],
+                "example": "RFC5424"
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "tcp",
+                  "udp"
+                ],
+                "example": "tcp",
+                "description": "Transport protocol to be used to send logs to the SIEM server"
+              }
+            },
+            "required": [
+              "enableTLS",
+              "serverURL",
+              "serverPort",
+              "format"
+            ]
+          }
+        }
+      },
+      "AuditConfig": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/AuditConfigResponse"
+          },
+          {
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "example": "abc"
+              }
+            }
+          }
+        ]
+      },
+      "ComplianceAuditConfigs": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AuditConfig"
+            }
+          }
+        },
+        "required": [
+          "data"
+        ]
+      },
+      "ErrorResponse": {
+        "required": [
+          "message"
+        ],
+        "properties": {
+          "message": {
+            "type": "string"
+          }
+        }
+      },
+      "StaticRouteDTO": {
+        "type": "object",
+        "properties": {
+          "destination": {
+            "type": "string",
+            "description": "The destination address of the static route"
+          },
+          "gateway": {
+            "type": "string",
+            "description": "The gateway address of the static route"
+          },
+          "netmask": {
+            "type": "string",
+            "description": "The netmask information of the static route"
+          }
+        },
+        "required": [
+          "destination",
+          "gateway",
+          "netmask"
+        ]
+      },
+      "InterfaceDTO": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The name of the interface like eth0, bond0 etc."
+          },
+          "addressingType": {
+            "type": "string",
+            "description": "The addressing type of the interface"
+          },
+          "dnsServers": {
+            "description": "List of dns servers for the interface",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ntpServers": {
+            "description": "List of NTP servers  for the interface",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "macAddress": {
+            "type": "string",
+            "description": "The mac address of the interface"
+          },
+          "ipAddress": {
+            "type": "string",
+            "description": "The IP address of the interface"
+          },
+          "subnetMask": {
+            "type": "string",
+            "description": "The subnet mask of the interface"
+          },
+          "defaultGateway": {
+            "type": "string",
+            "description": "The default gateway of the interface"
+          },
+          "link": {
+            "type": "boolean",
+            "description": "The link status of the interface"
+          },
+          "capacity": {
+            "type": "number",
+            "description": "The capacity of the interface"
+          },
+          "slaves": {
+            "type": "string",
+            "description": "The slaves of the interface"
+          },
+          "staticRoutes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StaticRouteDTO"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "addressingType",
+          "dnsServers",
+          "ntpServers",
+          "macAddress",
+          "ipAddress",
+          "subnetMask",
+          "defaultGateway",
+          "link",
+          "capacity",
+          "slaves",
+          "staticRoutes"
+        ]
+      },
+      "ListeningPortDTO": {
+        "type": "object",
+        "properties": {
+          "typeofService": {
+            "type": "string",
+            "description": "The type of the service, e.g., RDPProxy, HTTPS etc."
+          },
+          "portNumberRange": {
+            "description": "The range of ports for the service",
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "protocol": {
+            "type": "string",
+            "description": "The protocol used e.g., TCP, UDP etc."
+          }
+        },
+        "required": [
+          "typeofService",
+          "portNumberRange",
+          "protocol"
+        ]
+      },
+      "NetworkDTO": {
+        "type": "object",
+        "properties": {
+          "multicastIPs": {
+            "description": "List of multicast IPs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "interfaces": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/InterfaceDTO"
+            }
+          },
+          "listeningPorts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ListeningPortDTO"
+            }
+          }
+        },
+        "required": [
+          "interfaces"
+        ]
+      },
+      "DeviceV1DTO": {
+        "type": "object",
+        "properties": {
+          "articleNumber": {
+            "type": "string",
+            "description": "The article number of the device"
+          },
+          "deviceId": {
+            "type": "string",
+            "description": "The device ID"
+          },
+          "name": {
+            "type": "string",
+            "description": "The device name"
+          },
+          "modelName": {
+            "type": "string",
+            "description": "The model name of the device"
+          },
+          "serialNumber": {
+            "type": "string",
+            "description": "The serial number of the device"
+          },
+          "firmwareVersion": {
+            "type": "string",
+            "description": "The firmware version of the device"
+          },
+          "network": {
+            "$ref": "#/components/schemas/NetworkDTO"
+          }
+        },
+        "required": [
+          "articleNumber",
+          "deviceId",
+          "name",
+          "modelName",
+          "serialNumber",
+          "firmwareVersion",
+          "network"
+        ]
+      },
+      "PageTokenMeta": {
+        "type": "object",
+        "properties": {
+          "nextPageToken": {
+            "type": "string"
+          }
+        }
+      },
+      "PaginatedDevicesV1DTO": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "description": "List of paginated devices",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DeviceV1DTO"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/PageTokenMeta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      }
+    },
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "OAuth2.0 Access Token"
+      },
+      "oauth2": {
+        "type": "oauth2",
+        "flows": {
+          "clientCredentials": {
+            "tokenUrl": "/auth/realms/OCS/protocol/openid-connect/token",
+            "scopes": {
+              "openid": "default scope"
+            }
+          }
+        }
+      }
+    }
+  }
+}
